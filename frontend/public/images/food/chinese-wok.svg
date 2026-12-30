@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-label="Chinese Noodles and Wok">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fee8e4"/>
+      <stop offset="100%" stop-color="#fbc7bd"/>
+    </linearGradient>
+    <radialGradient id="plate" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="85%" stop-color="#f5efe6"/>
+      <stop offset="100%" stop-color="#e5dccf"/>
+    </radialGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#2c1810" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="400" height="240" fill="url(#bg)"/>
+  <circle cx="340" cy="40" r="70" fill="#ffffff" opacity="0.12"/>
+  <circle cx="60" cy="200" r="55" fill="#ffffff" opacity="0.10"/>
+  
+        <path d="M116 116 Q200 205 284 116 Z" fill="#2d2926" filter="url(#shadow)"/>
+        <ellipse cx="200" cy="116" rx="84" ry="28" fill="#3e3935"/>
+        <ellipse cx="200" cy="116" rx="74" ry="22" fill="#f3c46b"/>
+        <g fill="none" stroke="#d98a2b" stroke-width="4" stroke-linecap="round">
+          <path d="M144 112 Q180 96 226 114"/><path d="M152 122 Q200 106 248 122"/><path d="M165 130 Q202 118 238 128"/>
+        </g>
+        <circle cx="172" cy="110" r="6" fill="#d93829"/><circle cx="224" cy="112" r="6" fill="#d93829"/>
+        <circle cx="198" cy="108" r="5" fill="#2e8b57"/>
+        <line x1="230" y1="60" x2="310" y2="108" stroke="#8d5524" stroke-width="4.5" stroke-linecap="round"/>
+        <line x1="222" y1="72" x2="306" y2="116" stroke="#a66a35" stroke-width="4.5" stroke-linecap="round"/>
+        
+</svg>

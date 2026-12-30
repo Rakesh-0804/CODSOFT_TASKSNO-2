@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-label="Gourmet Burger">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff3d6"/>
+      <stop offset="100%" stop-color="#fad896"/>
+    </linearGradient>
+    <radialGradient id="plate" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="85%" stop-color="#f5efe6"/>
+      <stop offset="100%" stop-color="#e5dccf"/>
+    </radialGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#2c1810" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="400" height="240" fill="url(#bg)"/>
+  <circle cx="340" cy="40" r="70" fill="#ffffff" opacity="0.12"/>
+  <circle cx="60" cy="200" r="55" fill="#ffffff" opacity="0.10"/>
+  
+        <ellipse cx="200" cy="176" rx="120" ry="22" fill="#d6c5ae" opacity="0.5"/>
+        <path d="M132 108 Q200 46 268 108 Z" fill="#e0943e" filter="url(#shadow)"/>
+        <ellipse cx="178" cy="84" rx="4" ry="2" fill="#fff6e0"/><ellipse cx="204" cy="76" rx="4" ry="2" fill="#fff6e0"/>
+        <path d="M126 114 Q145 104 164 114 Q182 124 200 114 Q218 104 236 114 Q255 124 274 114" fill="none" stroke="#3ca35a" stroke-width="8" stroke-linecap="round"/>
+        <rect x="132" y="120" width="136" height="10" rx="5" fill="#d93829"/>
+        <polygon points="134,130 266,130 250,144 200,136 150,144" fill="#ffc436"/>
+        <rect x="130" y="136" width="140" height="18" rx="9" fill="#6b3b24"/>
+        <path d="M134 156 L266 156 Q266 174 248 174 L152 174 Q134 174 134 156 Z" fill="#d98b36"/>
+        
+</svg>

@@ -1,0 +1,34 @@
+{
+  "k": 5,
+  "dataset_stats": {
+    "restaurants": 80,
+    "food_items": 744,
+    "users": 100,
+    "total_ratings": 2341,
+    "train_ratings": 1868,
+    "test_ratings": 473
+  },
+  "models": {
+    "content_based": {
+      "precision@5": 0.22,
+      "recall@5": 0.3423,
+      "ndcg@5": 0.3014,
+      "rmse": 0.9485,
+      "mae": 0.7621
+    },
+    "collaborative": {
+      "precision@5": 0.152,
+      "recall@5": 0.22,
+      "ndcg@5": 0.1858,
+      "rmse": 1.0859,
+      "mae": 0.8755
+    },
+    "hybrid": {
+      "precision@5": 0.224,
+      "recall@5": 0.3443,
+      "ndcg@5": 0.2995,
+      "rmse": 0.9208,
+      "mae": 0.7495
+    }
+  }
+}

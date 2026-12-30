@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-label="Curry and Naan">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe5d4"/>
+      <stop offset="100%" stop-color="#f8bfa0"/>
+    </linearGradient>
+    <radialGradient id="plate" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="85%" stop-color="#f5efe6"/>
+      <stop offset="100%" stop-color="#e5dccf"/>
+    </radialGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#2c1810" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="400" height="240" fill="url(#bg)"/>
+  <circle cx="340" cy="40" r="70" fill="#ffffff" opacity="0.12"/>
+  <circle cx="60" cy="200" r="55" fill="#ffffff" opacity="0.10"/>
+  
+        <circle cx="236" cy="128" r="68" fill="#4a3728" filter="url(#shadow)"/>
+        <circle cx="236" cy="128" r="58" fill="#d9541e"/>
+        <circle cx="236" cy="128" r="46" fill="#e86b2a"/>
+        <rect x="212" y="108" width="16" height="14" rx="4" fill="#fff4e0"/>
+        <rect x="242" y="114" width="18" height="14" rx="4" fill="#fff4e0"/>
+        <rect x="226" y="136" width="16" height="14" rx="4" fill="#fff4e0"/>
+        <path d="M214 128 Q236 112 256 128 Q236 144 222 132" fill="none" stroke="#fff8ee" stroke-width="3.5" stroke-linecap="round"/>
+        <circle cx="236" cy="126" r="4" fill="#2e8b57"/>
+        <path d="M74 148 Q95 72 156 84 Q172 140 120 170 Q80 172 74 148 Z" fill="#e8c07d" filter="url(#shadow)"/>
+        <ellipse cx="118" cy="116" rx="8" ry="5" fill="#b87635" opacity="0.5"/>
+        <ellipse cx="132" cy="138" rx="9" ry="5" fill="#b87635" opacity="0.45"/>
+        <circle cx="115" cy="128" r="2.5" fill="#2e8b57"/>
+        <circle cx="136" cy="118" r="2.5" fill="#2e8b57"/>
+        
+</svg>

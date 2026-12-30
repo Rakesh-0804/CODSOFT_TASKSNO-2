@@ -1,0 +1,745 @@
+food_id,restaurant_id,food_name,category,cuisine,price,dietary_type,ingredients,mood_tags,image_url,average_rating
+1,1,Rava Dosa,Breakfast,South Indian,100,Veg,"semolina, rice flour, cumin, green chilli, onions, coriander",comfort,/images/food/dosa.svg,4.0
+2,1,Ghee Roast Dosa,Breakfast,South Indian,90,Veg,"crispy dosa batter, clarified butter, gun powder spice, chutney",comfort,/images/food/dosa.svg,3.75
+3,1,Pesarattu Upma,Breakfast,South Indian,80,Vegan,"green moong dal crepe, semolina upma, ginger, green chilli",healthy comfort spicy,/images/food/dosa.svg,4.23
+4,1,Natu Kodi Pulusu & Ragi Sangati,Main Course,South Indian,210,Non-Veg,"country chicken, red chillies, coriander seeds, tamarind, millet",spicy comfort,/images/food/biryani.jpg,3.0
+5,1,Gongura Mutton Biryani,Biryani,South Indian,275,Non-Veg,"basmati rice, tender mutton, sorrel leaves, saffron, whole spices",spicy,/images/food/biryani.jpg,5.0
+6,1,Margherita Pizza,Pizza,Italian,140,Veg,"san marzano tomato sauce, fresh mozzarella, sweet basil, olive oil",comfort,/images/food/pizza.jpg,3.0
+7,1,Peri Peri Chicken Pasta,Pasta,Italian,220,Non-Veg,"penne pasta, fiery peri peri grilled chicken, garlic tomato cream",spicy comfort,/images/food/pasta.svg,4.42
+8,1,Penne Arrabbiata,Pasta,Italian,185,Vegan,"penne pasta, spicy garlic tomato chili sauce, parsley, olive oil",spicy comfort,/images/food/pasta.svg,3.0
+9,1,Spicy Paneer Wrap,Wrap,Fast Food,120,Veg,"tortilla wrap, grilled paneer, chipotle mayo, shredded cabbage",spicy comfort,/images/food/burger-wrap.svg,3.33
+10,2,Palak Paneer,Main Course,North Indian,150,Veg,"spinach puree, cottage cheese cubes, garlic, cumin, ginger",healthy comfort,/images/food/curry-naan.jpg,5.0
+11,2,Tandoori Paneer Tikka,Starter,North Indian,175,Veg,"chargrilled cottage cheese, yogurt marinade, bell peppers, chaat masala",spicy healthy,/images/food/curry-naan.jpg,3.8
+12,2,Rajma Chawal Bowl,Rice,North Indian,155,Vegan,"red kidney beans, tomato gravy, cumin steamed rice, onion rings",comfort healthy,/images/food/salad-bowl.svg,4.0
+13,2,Chicken Tikka Masala,Main Course,North Indian,240,Non-Veg,"chargrilled chicken tikka, spiced onion tomato masala, cream",spicy comfort,/images/food/curry-naan.jpg,4.0
+14,2,Mutton Rogan Josh,Main Course,North Indian,265,Non-Veg,"slow-braised lamb, Kashmiri red chilli, fennel, ginger, yogurt",spicy,/images/food/curry-naan.jpg,4.0
+15,2,Gobi Manchurian,Starter,Chinese,140,Vegan,"crispy cauliflower florets, ginger garlic soy glaze, scallions",spicy comfort,/images/food/chinese-wok.jpg,5.0
+16,2,Chilli Chicken Gravy,Main Course,Chinese,220,Non-Veg,"crispy chicken cubes, green chillies, soy garlic pepper sauce",spicy,/images/food/chinese-wok.jpg,3.5
+17,2,Gobi Manchurian,Starter,Chinese,140,Vegan,"crispy cauliflower florets, ginger garlic soy glaze, scallions",spicy comfort,/images/food/chinese-wok.jpg,3.25
+18,2,Mango Chia Pudding,Dessert,Desserts & Sweets,105,Vegan,"chia seeds, coconut milk, Alphonso mango puree, mint",sweet healthy,/images/food/curry-naan.jpg,3.71
+19,3,Pesto Fusilli Bowl,Pasta,Italian,210,Veg,"fusilli, basil pine nut pesto, cherry tomatoes, olive oil",healthy,/images/food/pasta.svg,3.5
+20,3,Tiramisu Cup,Dessert,Italian,125,Veg,"espresso soaked sponge, mascarpone cream, dark cocoa dusting",sweet comfort,/images/food/chocolate-dessert.svg,2.5
+21,3,Penne Arrabbiata,Pasta,Italian,165,Vegan,"penne pasta, spicy garlic tomato chili sauce, parsley, olive oil",spicy comfort,/images/food/pasta.svg,3.67
+22,3,Grilled Chicken Herb Pizza,Pizza,Italian,265,Non-Veg,"stone-baked crust, herb roasted chicken, caramelized onions, olives",comfort healthy,/images/food/pizza.jpg,3.0
+23,3,Chicken Pepperoni Pizza,Pizza,Italian,275,Non-Veg,"crispy crust, mozzarella, smoked chicken pepperoni, chili flakes",spicy comfort,/images/food/pizza.jpg,4.07
+24,3,Loaded Peri Peri Fries,Sides,Fast Food,95,Vegan,"crispy potato fries, african peri peri spice, herbs",spicy,/images/food/burger-wrap.svg,4.8
+25,3,Chicken Shawarma Roll,Wrap,Fast Food,160,Non-Veg,"roasted spiced chicken strips, garlic toum, pickled veggies, pita",comfort spicy,/images/food/burger-wrap.svg,4.0
+26,3,Loaded Peri Peri Fries,Sides,Fast Food,100,Vegan,"crispy potato fries, african peri peri spice, herbs",spicy,/images/food/burger-wrap.svg,4.33
+27,3,Belgian Dark Chocolate Brownie,Dessert,Desserts & Sweets,145,Veg,"dark cocoa, walnuts, butter, espresso chocolate ganache",sweet comfort,/images/food/chocolate-dessert.svg,5.0
+28,4,Chilli Paneer Dry,Starter,Chinese,180,Veg,"crispy cottage cheese, green chillies, soy sauce, capsicum",spicy,/images/food/chinese-wok.jpg,4.33
+29,4,Chilli Paneer Dry,Starter,Chinese,170,Veg,"crispy cottage cheese, green chillies, soy sauce, capsicum",spicy,/images/food/chinese-wok.jpg,4.0
+30,4,Crispy Honey Chilli Potato,Starter,Chinese,135,Vegan,"fried potato fingers, sesame seeds, sweet chili garlic glaze",sweet spicy,/images/food/chinese-wok.jpg,2.0
+31,4,Chicken Manchurian Noodles,Noodles,Chinese,175,Non-Veg,"noodles, tender chicken dumplings, garlic soy chili sauce",spicy comfort,/images/food/chinese-wok.jpg,4.4
+32,4,Schezwan Chicken Fried Rice,Rice,Chinese,220,Non-Veg,"wok-fried rice, diced chicken, egg, fiery schezwan chilli sauce",spicy comfort,/images/food/chinese-wok.jpg,5.0
+33,4,Grilled Tofu Buddha Bowl,Bowl,Healthy & Salads,195,Vegan,"brown rice, sesame tofu, edamame, steamed broccoli, miso dressing",healthy comfort,/images/food/salad-bowl.svg,3.88
+34,4,Peri Peri Grilled Chicken Bowl,Bowl,Healthy & Salads,185,Non-Veg,"brown rice, peri peri chicken breast, roasted peppers, corn salsa",healthy spicy comfort,/images/food/salad-bowl.svg,4.41
+35,4,Oats Berry Smoothie Bowl,Breakfast,Healthy & Salads,125,Vegan,"rolled oats, almond milk, blueberries, chia seeds, banana",healthy sweet,/images/food/salad-bowl.svg,4.0
+36,4,Vegan Coconut Gelato,Dessert,Desserts & Sweets,100,Vegan,"organic coconut cream, vanilla bean, toasted coconut flakes",sweet,/images/food/chocolate-dessert.svg,3.5
+37,5,Spicy Paneer Wrap,Wrap,Fast Food,115,Veg,"tortilla wrap, grilled paneer, chipotle mayo, shredded cabbage",spicy comfort,/images/food/burger-wrap.svg,5.0
+38,5,Cheese Corn Sandwich,Sandwich,Fast Food,85,Veg,"sweet corn, melted mozzarella, oregano, grilled bread",comfort,/images/food/burger-wrap.svg,5.0
+39,5,Loaded Peri Peri Fries,Sides,Fast Food,100,Vegan,"crispy potato fries, african peri peri spice, herbs",spicy,/images/food/burger-wrap.svg,5.0
+40,5,Crispy Chicken Burger,Burger,Fast Food,165,Non-Veg,"fried spiced chicken fillet, coleslaw, pickles, brioche bun",comfort spicy,/images/food/burger-wrap.svg,4.72
+41,5,Fiery Nashville Chicken Wings,Starter,Fast Food,165,Non-Veg,crispy chicken wings tossed in cayenne garlic hot glaze,spicy,/images/food/chicken-grill.svg,4.33
+42,5,Rasmalai Duo,Dessert,Desserts & Sweets,110,Veg,"soft cottage cheese patties, chilled saffron milk, pistachios",sweet comfort,/images/food/gulab-jamun.svg,4.6
+43,5,Eggnog Caramel Custard,Dessert,Desserts & Sweets,125,Non-Veg,"rich baked egg custard, caramelized sugar glaze, Madagascar vanilla",sweet comfort,/images/food/chocolate-dessert.svg,3.98
+44,5,Vegan Coconut Gelato,Dessert,Desserts & Sweets,140,Vegan,"organic coconut cream, vanilla bean, toasted coconut flakes",sweet,/images/food/chocolate-dessert.svg,3.6
+45,5,Rajma Chawal Bowl,Rice,North Indian,140,Vegan,"red kidney beans, tomato gravy, cumin steamed rice, onion rings",comfort healthy,/images/food/salad-bowl.svg,3.75
+46,6,Mediterranean Greek Salad,Salad,Healthy & Salads,185,Veg,"cucumber, feta cheese, kalamata olives, cherry tomatoes, oregano",healthy,/images/food/salad-bowl.svg,3.5
+47,6,Mediterranean Greek Salad,Salad,Healthy & Salads,160,Veg,"cucumber, feta cheese, kalamata olives, cherry tomatoes, oregano",healthy,/images/food/salad-bowl.svg,1.67
+48,6,Quinoa Chickpea Power Bowl,Salad,Healthy & Salads,195,Vegan,"tri-color quinoa, roasted chickpeas, avocado, lemon tahini dressing",healthy,/images/food/salad-bowl.svg,4.43
+49,6,High-Protein Chicken Salad,Salad,Healthy & Salads,175,Non-Veg,"herb grilled chicken, baby spinach, boiled egg, olive oil vinaigrette",healthy,/images/food/salad-bowl.svg,4.0
+50,6,Peri Peri Grilled Chicken Bowl,Bowl,Healthy & Salads,185,Non-Veg,"brown rice, peri peri chicken breast, roasted peppers, corn salsa",healthy spicy comfort,/images/food/salad-bowl.svg,3.82
+51,6,Andhra Karam Dosa,Breakfast,South Indian,105,Vegan,"crispy rice dosa, fiery red chilli garlic karam chutney, onions",spicy comfort,/images/food/dosa.svg,4.5
+52,6,Natu Kodi Pulusu & Ragi Sangati,Main Course,South Indian,250,Non-Veg,"country chicken, red chillies, coriander seeds, tamarind, millet",spicy comfort,/images/food/biryani.jpg,5.0
+53,6,Andhra Karam Dosa,Breakfast,South Indian,90,Vegan,"crispy rice dosa, fiery red chilli garlic karam chutney, onions",spicy comfort,/images/food/dosa.svg,4.12
+54,6,Kulfi Falooda,Dessert,Desserts & Sweets,100,Veg,"cardamom kulfi, vermicelli, basil seeds, rose syrup",sweet,/images/food/gulab-jamun.svg,4.6
+55,7,Belgian Dark Chocolate Brownie,Dessert,Desserts & Sweets,125,Veg,"dark cocoa, walnuts, butter, espresso chocolate ganache",sweet comfort,/images/food/chocolate-dessert.svg,3.83
+56,7,Rasmalai Duo,Dessert,Desserts & Sweets,110,Veg,"soft cottage cheese patties, chilled saffron milk, pistachios",sweet comfort,/images/food/gulab-jamun.svg,4.67
+57,7,Spiced Ginger Jaggery Cake,Dessert,Desserts & Sweets,90,Vegan,"whole wheat, fresh ginger spice, organic jaggery, cinnamon",sweet spicy,/images/food/chocolate-dessert.svg,4.0
+58,7,Eggnog Caramel Custard,Dessert,Desserts & Sweets,125,Non-Veg,"rich baked egg custard, caramelized sugar glaze, Madagascar vanilla",sweet comfort,/images/food/chocolate-dessert.svg,4.66
+59,7,Eggnog Caramel Custard,Dessert,Desserts & Sweets,100,Non-Veg,"rich baked egg custard, caramelized sugar glaze, Madagascar vanilla",sweet comfort,/images/food/chocolate-dessert.svg,4.64
+60,7,Hyderabadi Chicken Biryani,Biryani,North Indian,220,Non-Veg,"long grain basmati rice, marinated chicken, fried onions, mint, saffron",spicy comfort,/images/food/biryani.jpg,3.67
+61,7,Chicken Tikka Masala,Main Course,North Indian,275,Non-Veg,"chargrilled chicken tikka, spiced onion tomato masala, cream",spicy comfort,/images/food/curry-naan.jpg,4.0
+62,7,Kadai Mushroom,Main Course,North Indian,160,Vegan,"button mushrooms, capsicum, crushed coriander, tomato onion masala",spicy,/images/food/curry-naan.jpg,3.33
+63,7,Chicken Clear Noodle Soup,Soup,Chinese,165,Non-Veg,"slow-simmered chicken broth, soft noodles, bok choy, ginger",comfort healthy,/images/food/chinese-wok.jpg,4.5
+64,8,Rava Dosa,Breakfast,South Indian,70,Veg,"semolina, rice flour, cumin, green chilli, onions, coriander",comfort,/images/food/dosa.svg,4.0
+65,8,Ghee Roast Dosa,Breakfast,South Indian,95,Veg,"crispy dosa batter, clarified butter, gun powder spice, chutney",comfort,/images/food/dosa.svg,4.0
+66,8,Idli Vada Combo,Breakfast,South Indian,70,Vegan,"steamed rice cakes, lentil fritters, coconut chutney, sambar",comfort healthy,/images/food/idli-vada.svg,4.6
+67,8,Chicken Ghee Roast,Starter,South Indian,265,Non-Veg,"succulent chicken, roasted red chillies, clarified butter, curry leaves",spicy comfort,/images/food/chicken-grill.svg,4.16
+68,8,Egg Dosa,Breakfast,South Indian,90,Non-Veg,"crispy dosa topped with spiced beaten egg, black pepper, onions",comfort,/images/food/dosa.svg,5.0
+69,8,Classic Chicken Lasagna,Main Course,Italian,240,Non-Veg,"layered pasta sheets, minced chicken ragu, bechamel, mozzarella",comfort,/images/food/pasta.svg,3.0
+70,8,Chicken Pepperoni Pizza,Pizza,Italian,240,Non-Veg,"crispy crust, mozzarella, smoked chicken pepperoni, chili flakes",spicy comfort,/images/food/pizza.jpg,3.87
+71,8,Vegan Roasted Veggie Pizza,Pizza,Italian,190,Vegan,"thin crust, tomato basil sauce, zucchini, olives, bell peppers, cashew cheese",healthy comfort,/images/food/pizza.jpg,3.0
+72,8,Spiced Ginger Jaggery Cake,Dessert,Desserts & Sweets,110,Vegan,"whole wheat, fresh ginger spice, organic jaggery, cinnamon",sweet spicy,/images/food/chocolate-dessert.svg,4.33
+73,9,Shahi Tukda,Dessert,North Indian,110,Veg,"toasted brioche, saffron thickened milk, pistachios, cardamom",sweet comfort,/images/food/gulab-jamun.svg,3.33
+74,9,Paneer Butter Masala,Main Course,North Indian,155,Veg,"cottage cheese, tomato puree, butter, cream, kasuri methi",comfort,/images/food/curry-naan.jpg,3.0
+75,9,Veg Dum Biryani,Biryani,North Indian,185,Vegan,"basmati rice, mixed vegetables, mint, saffron, whole garam masala",spicy comfort,/images/food/biryani.jpg,3.25
+76,9,Egg Curry & Jeera Rice,Combo,North Indian,165,Non-Veg,boiled eggs simmered in spiced onion gravy with cumin basmati rice,comfort spicy,/images/food/biryani.jpg,5.0
+77,9,Butter Chicken,Main Course,North Indian,240,Non-Veg,"tandoori chicken, velvety tomato makhani gravy, butter, fenugreek",comfort,/images/food/curry-naan.jpg,5.0
+78,9,Crispy Honey Chilli Potato,Starter,Chinese,120,Vegan,"fried potato fingers, sesame seeds, sweet chili garlic glaze",sweet spicy,/images/food/chinese-wok.jpg,3.25
+79,9,Schezwan Chicken Fried Rice,Rice,Chinese,160,Non-Veg,"wok-fried rice, diced chicken, egg, fiery schezwan chilli sauce",spicy comfort,/images/food/chinese-wok.jpg,4.75
+80,9,Crispy Honey Chilli Potato,Starter,Chinese,140,Vegan,"fried potato fingers, sesame seeds, sweet chili garlic glaze",sweet spicy,/images/food/chinese-wok.jpg,3.69
+81,9,Avocado Sourdough Toast,Breakfast,Healthy & Salads,165,Vegan,"artisan sourdough, smashed avocado, chili flakes, microgreens",healthy spicy,/images/food/salad-bowl.svg,4.0
+82,10,Paneer Tikka Pizza,Pizza,Italian,180,Veg,"hand-tossed dough, mozzarella, spiced paneer, red onions, oregano",comfort spicy,/images/food/pizza.jpg,3.33
+83,10,Margherita Pizza,Pizza,Italian,140,Veg,"san marzano tomato sauce, fresh mozzarella, sweet basil, olive oil",comfort,/images/food/pizza.jpg,3.33
+84,10,Vegan Roasted Veggie Pizza,Pizza,Italian,190,Vegan,"thin crust, tomato basil sauce, zucchini, olives, bell peppers, cashew cheese",healthy comfort,/images/food/pizza.jpg,5.0
+85,10,Classic Chicken Lasagna,Main Course,Italian,290,Non-Veg,"layered pasta sheets, minced chicken ragu, bechamel, mozzarella",comfort,/images/food/pasta.svg,4.72
+86,10,Grilled Chicken Herb Pizza,Pizza,Italian,195,Non-Veg,"stone-baked crust, herb roasted chicken, caramelized onions, olives",comfort healthy,/images/food/pizza.jpg,4.48
+87,10,Classic Veg Burger,Burger,Fast Food,85,Veg,"crispy vegetable patty, lettuce, tomato, cheddar, sesame bun",comfort,/images/food/burger-wrap.svg,4.0
+88,10,Fiery Nashville Chicken Wings,Starter,Fast Food,205,Non-Veg,crispy chicken wings tossed in cayenne garlic hot glaze,spicy,/images/food/chicken-grill.svg,4.0
+89,10,Vegan Falafel Pita,Wrap,Fast Food,110,Vegan,"chickpea falafel, hummus, pickled turnip, tahini, pita bread",healthy comfort,/images/food/burger-wrap.svg,3.0
+90,10,Warm Gulab Jamun,Dessert,Desserts & Sweets,85,Veg,"milk solids dumplings, cardamom rose sugar syrup, pistachios",sweet comfort,/images/food/gulab-jamun.svg,4.0
+91,11,Chilli Paneer Dry,Starter,Chinese,160,Veg,"crispy cottage cheese, green chillies, soy sauce, capsicum",spicy,/images/food/chinese-wok.jpg,4.0
+92,11,Chilli Paneer Dry,Starter,Chinese,160,Veg,"crispy cottage cheese, green chillies, soy sauce, capsicum",spicy,/images/food/chinese-wok.jpg,4.0
+93,11,Schezwan Fried Rice,Rice,Chinese,145,Vegan,"steamed rice, fiery schezwan chili paste, garlic, bell peppers",spicy comfort,/images/food/chinese-wok.jpg,3.17
+94,11,Chicken Clear Noodle Soup,Soup,Chinese,165,Non-Veg,"slow-simmered chicken broth, soft noodles, bok choy, ginger",comfort healthy,/images/food/chinese-wok.jpg,4.0
+95,11,Chicken Manchurian Noodles,Noodles,Chinese,175,Non-Veg,"noodles, tender chicken dumplings, garlic soy chili sauce",spicy comfort,/images/food/chinese-wok.jpg,5.0
+96,11,Kachumber Sprout Salad,Salad,Healthy & Salads,85,Vegan,"moong sprouts, cucumber, tomato, pomegranate, lemon, chaat masala",healthy spicy,/images/food/salad-bowl.svg,4.17
+97,11,Lemon Herb Fish & Quinoa,Main Course,Healthy & Salads,275,Non-Veg,"pan-seared white fish, lemon garlic herbs, steamed quinoa, greens",healthy comfort,/images/food/salad-bowl.svg,2.0
+98,11,Avocado Sourdough Toast,Breakfast,Healthy & Salads,190,Vegan,"artisan sourdough, smashed avocado, chili flakes, microgreens",healthy spicy,/images/food/salad-bowl.svg,4.5
+99,11,Natu Kodi Pulusu & Ragi Sangati,Main Course,South Indian,260,Non-Veg,"country chicken, red chillies, coriander seeds, tamarind, millet",spicy comfort,/images/food/biryani.jpg,4.0
+100,12,Classic Veg Burger,Burger,Fast Food,95,Veg,"crispy vegetable patty, lettuce, tomato, cheddar, sesame bun",comfort,/images/food/burger-wrap.svg,2.0
+101,12,Spicy Paneer Wrap,Wrap,Fast Food,140,Veg,"tortilla wrap, grilled paneer, chipotle mayo, shredded cabbage",spicy comfort,/images/food/burger-wrap.svg,2.67
+102,12,Vegan Falafel Pita,Wrap,Fast Food,125,Vegan,"chickpea falafel, hummus, pickled turnip, tahini, pita bread",healthy comfort,/images/food/burger-wrap.svg,3.5
+103,12,Grilled Chicken Club Sandwich,Sandwich,Fast Food,160,Non-Veg,"toasted bread, grilled chicken breast, egg, lettuce, mustard",comfort healthy,/images/food/burger-wrap.svg,4.5
+104,12,Crispy Chicken Burger,Burger,Fast Food,150,Non-Veg,"fried spiced chicken fillet, coleslaw, pickles, brioche bun",comfort spicy,/images/food/burger-wrap.svg,4.41
+105,12,Mango Chia Pudding,Dessert,Desserts & Sweets,110,Vegan,"chia seeds, coconut milk, Alphonso mango puree, mint",sweet healthy,/images/food/curry-naan.jpg,3.25
+106,12,Eggnog Caramel Custard,Dessert,Desserts & Sweets,125,Non-Veg,"rich baked egg custard, caramelized sugar glaze, Madagascar vanilla",sweet comfort,/images/food/chocolate-dessert.svg,4.65
+107,12,Mango Chia Pudding,Dessert,Desserts & Sweets,125,Vegan,"chia seeds, coconut milk, Alphonso mango puree, mint",sweet healthy,/images/food/curry-naan.jpg,4.14
+108,12,Mango Chia Pudding,Dessert,Desserts & Sweets,115,Vegan,"chia seeds, coconut milk, Alphonso mango puree, mint",sweet healthy,/images/food/curry-naan.jpg,3.73
+109,13,Mediterranean Greek Salad,Salad,Healthy & Salads,135,Veg,"cucumber, feta cheese, kalamata olives, cherry tomatoes, oregano",healthy,/images/food/salad-bowl.svg,1.0
+110,13,Mediterranean Greek Salad,Salad,Healthy & Salads,150,Veg,"cucumber, feta cheese, kalamata olives, cherry tomatoes, oregano",healthy,/images/food/salad-bowl.svg,2.0
+111,13,Kachumber Sprout Salad,Salad,Healthy & Salads,80,Vegan,"moong sprouts, cucumber, tomato, pomegranate, lemon, chaat masala",healthy spicy,/images/food/salad-bowl.svg,4.17
+112,13,Peri Peri Grilled Chicken Bowl,Bowl,Healthy & Salads,185,Non-Veg,"brown rice, peri peri chicken breast, roasted peppers, corn salsa",healthy spicy comfort,/images/food/salad-bowl.svg,3.0
+113,13,Lemon Herb Fish & Quinoa,Main Course,Healthy & Salads,240,Non-Veg,"pan-seared white fish, lemon garlic herbs, steamed quinoa, greens",healthy comfort,/images/food/salad-bowl.svg,4.38
+114,13,Chicken Ghee Roast,Starter,South Indian,195,Non-Veg,"succulent chicken, roasted red chillies, clarified butter, curry leaves",spicy comfort,/images/food/chicken-grill.svg,4.0
+115,13,Chicken Ghee Roast,Starter,South Indian,265,Non-Veg,"succulent chicken, roasted red chillies, clarified butter, curry leaves",spicy comfort,/images/food/chicken-grill.svg,2.0
+116,13,Pesarattu Upma,Breakfast,South Indian,90,Vegan,"green moong dal crepe, semolina upma, ginger, green chilli",healthy comfort spicy,/images/food/dosa.svg,4.29
+117,13,Vegan Roasted Veggie Pizza,Pizza,Italian,190,Vegan,"thin crust, tomato basil sauce, zucchini, olives, bell peppers, cashew cheese",healthy comfort,/images/food/pizza.jpg,4.0
+118,14,Kulfi Falooda,Dessert,Desserts & Sweets,130,Veg,"cardamom kulfi, vermicelli, basil seeds, rose syrup",sweet,/images/food/gulab-jamun.svg,4.33
+119,14,Warm Gulab Jamun,Dessert,Desserts & Sweets,70,Veg,"milk solids dumplings, cardamom rose sugar syrup, pistachios",sweet comfort,/images/food/gulab-jamun.svg,4.6
+120,14,Ragi Jaggery Ladoo,Dessert,Desserts & Sweets,55,Vegan,"roasted finger millet, organic jaggery, sesame, cardamom",sweet healthy,/images/food/gulab-jamun.svg,5.0
+121,14,Eggnog Caramel Custard,Dessert,Desserts & Sweets,100,Non-Veg,"rich baked egg custard, caramelized sugar glaze, Madagascar vanilla",sweet comfort,/images/food/chocolate-dessert.svg,4.82
+122,14,Eggnog Caramel Custard,Dessert,Desserts & Sweets,100,Non-Veg,"rich baked egg custard, caramelized sugar glaze, Madagascar vanilla",sweet comfort,/images/food/chocolate-dessert.svg,3.84
+123,14,Paneer Butter Masala,Main Course,North Indian,170,Veg,"cottage cheese, tomato puree, butter, cream, kasuri methi",comfort,/images/food/curry-naan.jpg,4.5
+124,14,Egg Curry & Jeera Rice,Combo,North Indian,140,Non-Veg,boiled eggs simmered in spiced onion gravy with cumin basmati rice,comfort spicy,/images/food/biryani.jpg,3.81
+125,14,Rajma Chawal Bowl,Rice,North Indian,115,Vegan,"red kidney beans, tomato gravy, cumin steamed rice, onion rings",comfort healthy,/images/food/salad-bowl.svg,3.0
+126,14,Vegan Coconut Gelato,Dessert,Desserts & Sweets,120,Vegan,"organic coconut cream, vanilla bean, toasted coconut flakes",sweet,/images/food/chocolate-dessert.svg,3.33
+127,15,Rava Dosa,Breakfast,South Indian,70,Veg,"semolina, rice flour, cumin, green chilli, onions, coriander",comfort,/images/food/dosa.svg,4.33
+128,15,Ghee Roast Dosa,Breakfast,South Indian,110,Veg,"crispy dosa batter, clarified butter, gun powder spice, chutney",comfort,/images/food/dosa.svg,4.5
+129,15,Rayalaseema Ragi Sangati,Main Course,South Indian,135,Vegan,"finger millet balls, spicy lentil curry, sesame oil, garlic",comfort healthy spicy,/images/food/biryani.jpg,4.75
+130,15,Chettinad Chicken Curry,Main Course,South Indian,220,Non-Veg,"chicken, roasted coconut, black pepper, fennel, star anise, curry leaves",spicy,/images/food/curry-naan.jpg,3.33
+131,15,Natu Kodi Pulusu & Ragi Sangati,Main Course,South Indian,260,Non-Veg,"country chicken, red chillies, coriander seeds, tamarind, millet",spicy comfort,/images/food/biryani.jpg,4.62
+132,15,Creamy Alfredo Pasta,Pasta,Italian,185,Veg,"fettuccine, parmesan cream sauce, garlic, broccoli, black pepper",comfort,/images/food/pasta.svg,2.0
+133,15,Grilled Chicken Herb Pizza,Pizza,Italian,265,Non-Veg,"stone-baked crust, herb roasted chicken, caramelized onions, olives",comfort healthy,/images/food/pizza.jpg,3.0
+134,15,Penne Arrabbiata,Pasta,Italian,165,Vegan,"penne pasta, spicy garlic tomato chili sauce, parsley, olive oil",spicy comfort,/images/food/pasta.svg,3.0
+135,15,Crispy Chicken Burger,Burger,Fast Food,165,Non-Veg,"fried spiced chicken fillet, coleslaw, pickles, brioche bun",comfort spicy,/images/food/burger-wrap.svg,4.43
+136,16,Chole Bhature,Main Course,North Indian,150,Veg,"spiced chickpeas, puffed fried bread, pickled onions, amchur",comfort spicy,/images/food/curry-naan.jpg,4.33
+137,16,Palak Paneer,Main Course,North Indian,185,Veg,"spinach puree, cottage cheese cubes, garlic, cumin, ginger",healthy comfort,/images/food/curry-naan.jpg,4.0
+138,16,Dal Tadka,Main Course,North Indian,125,Vegan,"yellow lentils, cumin, garlic, dried red chilli, turmeric, coriander",comfort healthy,/images/food/curry-naan.jpg,3.8
+139,16,Hyderabadi Chicken Biryani,Biryani,North Indian,230,Non-Veg,"long grain basmati rice, marinated chicken, fried onions, mint, saffron",spicy comfort,/images/food/biryani.jpg,4.0
+140,16,Chicken Tikka Masala,Main Course,North Indian,250,Non-Veg,"chargrilled chicken tikka, spiced onion tomato masala, cream",spicy comfort,/images/food/curry-naan.jpg,5.0
+141,16,Chilli Chicken Gravy,Main Course,Chinese,200,Non-Veg,"crispy chicken cubes, green chillies, soy garlic pepper sauce",spicy,/images/food/chinese-wok.jpg,4.5
+142,16,Chicken Manchurian Noodles,Noodles,Chinese,155,Non-Veg,"noodles, tender chicken dumplings, garlic soy chili sauce",spicy comfort,/images/food/chinese-wok.jpg,4.4
+143,16,Schezwan Fried Rice,Rice,Chinese,120,Vegan,"steamed rice, fiery schezwan chili paste, garlic, bell peppers",spicy comfort,/images/food/chinese-wok.jpg,2.0
+144,16,Kulfi Falooda,Dessert,Desserts & Sweets,120,Veg,"cardamom kulfi, vermicelli, basil seeds, rose syrup",sweet,/images/food/gulab-jamun.svg,4.67
+145,17,Creamy Alfredo Pasta,Pasta,Italian,195,Veg,"fettuccine, parmesan cream sauce, garlic, broccoli, black pepper",comfort,/images/food/pasta.svg,5.0
+146,17,Pesto Fusilli Bowl,Pasta,Italian,220,Veg,"fusilli, basil pine nut pesto, cherry tomatoes, olive oil",healthy,/images/food/pasta.svg,3.6
+147,17,Penne Arrabbiata,Pasta,Italian,185,Vegan,"penne pasta, spicy garlic tomato chili sauce, parsley, olive oil",spicy comfort,/images/food/pasta.svg,3.0
+148,17,Peri Peri Chicken Pasta,Pasta,Italian,230,Non-Veg,"penne pasta, fiery peri peri grilled chicken, garlic tomato cream",spicy comfort,/images/food/pasta.svg,3.0
+149,17,Classic Chicken Lasagna,Main Course,Italian,210,Non-Veg,"layered pasta sheets, minced chicken ragu, bechamel, mozzarella",comfort,/images/food/pasta.svg,3.84
+150,17,Chicken Shawarma Roll,Wrap,Fast Food,120,Non-Veg,"roasted spiced chicken strips, garlic toum, pickled veggies, pita",comfort spicy,/images/food/burger-wrap.svg,5.0
+151,17,Crispy Chicken Burger,Burger,Fast Food,125,Non-Veg,"fried spiced chicken fillet, coleslaw, pickles, brioche bun",comfort spicy,/images/food/burger-wrap.svg,4.0
+152,17,Loaded Peri Peri Fries,Sides,Fast Food,100,Vegan,"crispy potato fries, african peri peri spice, herbs",spicy,/images/food/burger-wrap.svg,4.0
+153,17,Ragi Jaggery Ladoo,Dessert,Desserts & Sweets,65,Vegan,"roasted finger millet, organic jaggery, sesame, cardamom",sweet healthy,/images/food/gulab-jamun.svg,3.5
+154,18,Chilli Paneer Dry,Starter,Chinese,145,Veg,"crispy cottage cheese, green chillies, soy sauce, capsicum",spicy,/images/food/chinese-wok.jpg,3.67
+155,18,Chilli Paneer Dry,Starter,Chinese,160,Veg,"crispy cottage cheese, green chillies, soy sauce, capsicum",spicy,/images/food/chinese-wok.jpg,3.67
+156,18,Hot and Sour Veg Soup,Soup,Chinese,90,Vegan,"tofu, shiitake mushrooms, bamboo shoots, white pepper, vinegar",healthy spicy,/images/food/chinese-wok.jpg,4.0
+157,18,Chilli Chicken Gravy,Main Course,Chinese,200,Non-Veg,"crispy chicken cubes, green chillies, soy garlic pepper sauce",spicy,/images/food/chinese-wok.jpg,5.0
+158,18,Chicken Clear Noodle Soup,Soup,Chinese,165,Non-Veg,"slow-simmered chicken broth, soft noodles, bok choy, ginger",comfort healthy,/images/food/chinese-wok.jpg,4.0
+159,18,Oats Berry Smoothie Bowl,Breakfast,Healthy & Salads,150,Vegan,"rolled oats, almond milk, blueberries, chia seeds, banana",healthy sweet,/images/food/salad-bowl.svg,3.71
+160,18,High-Protein Chicken Salad,Salad,Healthy & Salads,195,Non-Veg,"herb grilled chicken, baby spinach, boiled egg, olive oil vinaigrette",healthy,/images/food/salad-bowl.svg,3.0
+161,18,Quinoa Chickpea Power Bowl,Salad,Healthy & Salads,180,Vegan,"tri-color quinoa, roasted chickpeas, avocado, lemon tahini dressing",healthy,/images/food/salad-bowl.svg,3.83
+162,18,Spiced Ginger Jaggery Cake,Dessert,Desserts & Sweets,90,Vegan,"whole wheat, fresh ginger spice, organic jaggery, cinnamon",sweet spicy,/images/food/chocolate-dessert.svg,3.71
+163,19,Choco Hazelnut Shake,Beverage,Fast Food,115,Veg,"chilled cocoa milkshake, roasted hazelnut, whipped cream",sweet comfort,/images/food/chocolate-dessert.svg,4.0
+164,19,Classic Veg Burger,Burger,Fast Food,105,Veg,"crispy vegetable patty, lettuce, tomato, cheddar, sesame bun",comfort,/images/food/burger-wrap.svg,4.67
+165,19,Loaded Peri Peri Fries,Sides,Fast Food,90,Vegan,"crispy potato fries, african peri peri spice, herbs",spicy,/images/food/burger-wrap.svg,3.6
+166,19,Chicken Shawarma Roll,Wrap,Fast Food,120,Non-Veg,"roasted spiced chicken strips, garlic toum, pickled veggies, pita",comfort spicy,/images/food/burger-wrap.svg,4.0
+167,19,Grilled Chicken Club Sandwich,Sandwich,Fast Food,170,Non-Veg,"toasted bread, grilled chicken breast, egg, lettuce, mustard",comfort healthy,/images/food/burger-wrap.svg,2.0
+168,19,Eggnog Caramel Custard,Dessert,Desserts & Sweets,140,Non-Veg,"rich baked egg custard, caramelized sugar glaze, Madagascar vanilla",sweet comfort,/images/food/chocolate-dessert.svg,4.7
+169,19,Eggnog Caramel Custard,Dessert,Desserts & Sweets,100,Non-Veg,"rich baked egg custard, caramelized sugar glaze, Madagascar vanilla",sweet comfort,/images/food/chocolate-dessert.svg,2.0
+170,19,Spiced Ginger Jaggery Cake,Dessert,Desserts & Sweets,80,Vegan,"whole wheat, fresh ginger spice, organic jaggery, cinnamon",sweet spicy,/images/food/chocolate-dessert.svg,3.5
+171,19,Rajma Chawal Bowl,Rice,North Indian,155,Vegan,"red kidney beans, tomato gravy, cumin steamed rice, onion rings",comfort healthy,/images/food/salad-bowl.svg,3.75
+172,20,Mediterranean Greek Salad,Salad,Healthy & Salads,135,Veg,"cucumber, feta cheese, kalamata olives, cherry tomatoes, oregano",healthy,/images/food/salad-bowl.svg,2.0
+173,20,Mediterranean Greek Salad,Salad,Healthy & Salads,135,Veg,"cucumber, feta cheese, kalamata olives, cherry tomatoes, oregano",healthy,/images/food/salad-bowl.svg,2.33
+174,20,Millet Khichdi Bowl,Bowl,Healthy & Salads,125,Vegan,"foxtail millet, moong dal, carrots, cumin, ginger, turmeric",healthy comfort,/images/food/biryani.jpg,3.57
+175,20,Lemon Herb Fish & Quinoa,Main Course,Healthy & Salads,230,Non-Veg,"pan-seared white fish, lemon garlic herbs, steamed quinoa, greens",healthy comfort,/images/food/salad-bowl.svg,1.5
+176,20,High-Protein Chicken Salad,Salad,Healthy & Salads,215,Non-Veg,"herb grilled chicken, baby spinach, boiled egg, olive oil vinaigrette",healthy,/images/food/salad-bowl.svg,3.99
+177,20,Ven Pongal,Breakfast,South Indian,75,Veg,"rice, yellow moong dal, black pepper, cumin, cashews, ghee",comfort,/images/food/idli-vada.svg,4.0
+178,20,Chettinad Chicken Curry,Main Course,South Indian,230,Non-Veg,"chicken, roasted coconut, black pepper, fennel, star anise, curry leaves",spicy,/images/food/curry-naan.jpg,4.63
+179,20,Idli Vada Combo,Breakfast,South Indian,55,Vegan,"steamed rice cakes, lentil fritters, coconut chutney, sambar",comfort healthy,/images/food/idli-vada.svg,5.0
+180,20,Warm Gulab Jamun,Dessert,Desserts & Sweets,80,Veg,"milk solids dumplings, cardamom rose sugar syrup, pistachios",sweet comfort,/images/food/gulab-jamun.svg,4.5
+181,21,Double Ka Meetha,Dessert,Desserts & Sweets,75,Veg,"fried bread pudding, saffron rabri, almonds, rose water",sweet comfort,/images/food/gulab-jamun.svg,4.33
+182,21,Belgian Dark Chocolate Brownie,Dessert,Desserts & Sweets,120,Veg,"dark cocoa, walnuts, butter, espresso chocolate ganache",sweet comfort,/images/food/chocolate-dessert.svg,4.0
+183,21,Vegan Coconut Gelato,Dessert,Desserts & Sweets,125,Vegan,"organic coconut cream, vanilla bean, toasted coconut flakes",sweet,/images/food/chocolate-dessert.svg,4.0
+184,21,Eggnog Caramel Custard,Dessert,Desserts & Sweets,100,Non-Veg,"rich baked egg custard, caramelized sugar glaze, Madagascar vanilla",sweet comfort,/images/food/chocolate-dessert.svg,3.76
+185,21,Eggnog Caramel Custard,Dessert,Desserts & Sweets,125,Non-Veg,"rich baked egg custard, caramelized sugar glaze, Madagascar vanilla",sweet comfort,/images/food/chocolate-dessert.svg,4.43
+186,21,Hyderabadi Chicken Biryani,Biryani,North Indian,220,Non-Veg,"long grain basmati rice, marinated chicken, fried onions, mint, saffron",spicy comfort,/images/food/biryani.jpg,4.66
+187,21,Hyderabadi Chicken Biryani,Biryani,North Indian,230,Non-Veg,"long grain basmati rice, marinated chicken, fried onions, mint, saffron",spicy comfort,/images/food/biryani.jpg,3.99
+188,21,Veg Dum Biryani,Biryani,North Indian,160,Vegan,"basmati rice, mixed vegetables, mint, saffron, whole garam masala",spicy comfort,/images/food/biryani.jpg,3.25
+189,21,Schezwan Fried Rice,Rice,Chinese,145,Vegan,"steamed rice, fiery schezwan chili paste, garlic, bell peppers",spicy comfort,/images/food/chinese-wok.jpg,3.5
+190,22,Rava Dosa,Breakfast,South Indian,100,Veg,"semolina, rice flour, cumin, green chilli, onions, coriander",comfort,/images/food/dosa.svg,4.0
+191,22,Ghee Roast Dosa,Breakfast,South Indian,100,Veg,"crispy dosa batter, clarified butter, gun powder spice, chutney",comfort,/images/food/dosa.svg,4.0
+192,22,Andhra Karam Dosa,Breakfast,South Indian,85,Vegan,"crispy rice dosa, fiery red chilli garlic karam chutney, onions",spicy comfort,/images/food/dosa.svg,4.5
+193,22,Gongura Mutton Biryani,Biryani,South Indian,275,Non-Veg,"basmati rice, tender mutton, sorrel leaves, saffron, whole spices",spicy,/images/food/biryani.jpg,4.54
+194,22,Chicken Ghee Roast,Starter,South Indian,230,Non-Veg,"succulent chicken, roasted red chillies, clarified butter, curry leaves",spicy comfort,/images/food/chicken-grill.svg,5.0
+195,22,Paneer Tikka Pizza,Pizza,Italian,180,Veg,"hand-tossed dough, mozzarella, spiced paneer, red onions, oregano",comfort spicy,/images/food/pizza.jpg,3.0
+196,22,Classic Chicken Lasagna,Main Course,Italian,210,Non-Veg,"layered pasta sheets, minced chicken ragu, bechamel, mozzarella",comfort,/images/food/pasta.svg,3.94
+197,22,Vegan Roasted Veggie Pizza,Pizza,Italian,230,Vegan,"thin crust, tomato basil sauce, zucchini, olives, bell peppers, cashew cheese",healthy comfort,/images/food/pizza.jpg,3.25
+198,22,Mango Chia Pudding,Dessert,Desserts & Sweets,125,Vegan,"chia seeds, coconut milk, Alphonso mango puree, mint",sweet healthy,/images/food/curry-naan.jpg,5.0
+199,23,Tandoori Paneer Tikka,Starter,North Indian,155,Veg,"chargrilled cottage cheese, yogurt marinade, bell peppers, chaat masala",spicy healthy,/images/food/curry-naan.jpg,4.5
+200,23,Shahi Tukda,Dessert,North Indian,95,Veg,"toasted brioche, saffron thickened milk, pistachios, cardamom",sweet comfort,/images/food/gulab-jamun.svg,5.0
+201,23,Kadai Mushroom,Main Course,North Indian,145,Vegan,"button mushrooms, capsicum, crushed coriander, tomato onion masala",spicy,/images/food/curry-naan.jpg,5.0
+202,23,Mutton Rogan Josh,Main Course,North Indian,240,Non-Veg,"slow-braised lamb, Kashmiri red chilli, fennel, ginger, yogurt",spicy,/images/food/curry-naan.jpg,3.75
+203,23,Egg Curry & Jeera Rice,Combo,North Indian,190,Non-Veg,boiled eggs simmered in spiced onion gravy with cumin basmati rice,comfort spicy,/images/food/biryani.jpg,5.0
+204,23,Chilli Paneer Dry,Starter,Chinese,180,Veg,"crispy cottage cheese, green chillies, soy sauce, capsicum",spicy,/images/food/chinese-wok.jpg,3.0
+205,23,Chicken Clear Noodle Soup,Soup,Chinese,165,Non-Veg,"slow-simmered chicken broth, soft noodles, bok choy, ginger",comfort healthy,/images/food/chinese-wok.jpg,4.5
+206,23,Hot and Sour Veg Soup,Soup,Chinese,110,Vegan,"tofu, shiitake mushrooms, bamboo shoots, white pepper, vinegar",healthy spicy,/images/food/chinese-wok.jpg,3.5
+207,23,Mediterranean Greek Salad,Salad,Healthy & Salads,150,Veg,"cucumber, feta cheese, kalamata olives, cherry tomatoes, oregano",healthy,/images/food/salad-bowl.svg,4.0
+208,24,Tiramisu Cup,Dessert,Italian,110,Veg,"espresso soaked sponge, mascarpone cream, dark cocoa dusting",sweet comfort,/images/food/chocolate-dessert.svg,3.0
+209,24,Paneer Tikka Pizza,Pizza,Italian,220,Veg,"hand-tossed dough, mozzarella, spiced paneer, red onions, oregano",comfort spicy,/images/food/pizza.jpg,3.25
+210,24,Vegan Roasted Veggie Pizza,Pizza,Italian,170,Vegan,"thin crust, tomato basil sauce, zucchini, olives, bell peppers, cashew cheese",healthy comfort,/images/food/pizza.jpg,3.2
+211,24,Chicken Pepperoni Pizza,Pizza,Italian,230,Non-Veg,"crispy crust, mozzarella, smoked chicken pepperoni, chili flakes",spicy comfort,/images/food/pizza.jpg,2.0
+212,24,Peri Peri Chicken Pasta,Pasta,Italian,185,Non-Veg,"penne pasta, fiery peri peri grilled chicken, garlic tomato cream",spicy comfort,/images/food/pasta.svg,4.76
+213,24,Grilled Chicken Club Sandwich,Sandwich,Fast Food,185,Non-Veg,"toasted bread, grilled chicken breast, egg, lettuce, mustard",comfort healthy,/images/food/burger-wrap.svg,4.0
+214,24,Grilled Chicken Club Sandwich,Sandwich,Fast Food,135,Non-Veg,"toasted bread, grilled chicken breast, egg, lettuce, mustard",comfort healthy,/images/food/burger-wrap.svg,3.0
+215,24,Vegan Falafel Pita,Wrap,Fast Food,125,Vegan,"chickpea falafel, hummus, pickled turnip, tahini, pita bread",healthy comfort,/images/food/burger-wrap.svg,3.6
+216,24,Vegan Coconut Gelato,Dessert,Desserts & Sweets,125,Vegan,"organic coconut cream, vanilla bean, toasted coconut flakes",sweet,/images/food/chocolate-dessert.svg,4.43
+217,25,Chilli Paneer Dry,Starter,Chinese,145,Veg,"crispy cottage cheese, green chillies, soy sauce, capsicum",spicy,/images/food/chinese-wok.jpg,4.0
+218,25,Chilli Paneer Dry,Starter,Chinese,195,Veg,"crispy cottage cheese, green chillies, soy sauce, capsicum",spicy,/images/food/chinese-wok.jpg,3.33
+219,25,Veg Hakka Noodles,Noodles,Chinese,125,Vegan,"wok-tossed noodles, cabbage, carrots, soy sauce, spring onions",comfort,/images/food/chinese-wok.jpg,3.71
+220,25,Schezwan Chicken Fried Rice,Rice,Chinese,220,Non-Veg,"wok-fried rice, diced chicken, egg, fiery schezwan chilli sauce",spicy comfort,/images/food/chinese-wok.jpg,4.4
+221,25,Chilli Chicken Gravy,Main Course,Chinese,240,Non-Veg,"crispy chicken cubes, green chillies, soy garlic pepper sauce",spicy,/images/food/chinese-wok.jpg,5.0
+222,25,High-Protein Chicken Salad,Salad,Healthy & Salads,175,Non-Veg,"herb grilled chicken, baby spinach, boiled egg, olive oil vinaigrette",healthy,/images/food/salad-bowl.svg,1.0
+223,25,Peri Peri Grilled Chicken Bowl,Bowl,Healthy & Salads,245,Non-Veg,"brown rice, peri peri chicken breast, roasted peppers, corn salsa",healthy spicy comfort,/images/food/salad-bowl.svg,3.5
+224,25,Kachumber Sprout Salad,Salad,Healthy & Salads,70,Vegan,"moong sprouts, cucumber, tomato, pomegranate, lemon, chaat masala",healthy spicy,/images/food/salad-bowl.svg,4.25
+225,25,Curd Rice,Rice,South Indian,80,Veg,"soft cooked rice, yogurt, mustard seeds, pomegranate, curry leaves",comfort healthy,/images/food/idli-vada.svg,4.5
+226,26,Cheese Corn Sandwich,Sandwich,Fast Food,105,Veg,"sweet corn, melted mozzarella, oregano, grilled bread",comfort,/images/food/burger-wrap.svg,4.67
+227,26,Choco Hazelnut Shake,Beverage,Fast Food,130,Veg,"chilled cocoa milkshake, roasted hazelnut, whipped cream",sweet comfort,/images/food/chocolate-dessert.svg,4.33
+228,26,Vegan Falafel Pita,Wrap,Fast Food,150,Vegan,"chickpea falafel, hummus, pickled turnip, tahini, pita bread",healthy comfort,/images/food/burger-wrap.svg,3.83
+229,26,Fiery Nashville Chicken Wings,Starter,Fast Food,195,Non-Veg,crispy chicken wings tossed in cayenne garlic hot glaze,spicy,/images/food/chicken-grill.svg,4.33
+230,26,Chicken Shawarma Roll,Wrap,Fast Food,140,Non-Veg,"roasted spiced chicken strips, garlic toum, pickled veggies, pita",comfort spicy,/images/food/burger-wrap.svg,4.31
+231,26,Kulfi Falooda,Dessert,Desserts & Sweets,110,Veg,"cardamom kulfi, vermicelli, basil seeds, rose syrup",sweet,/images/food/gulab-jamun.svg,4.6
+232,26,Eggnog Caramel Custard,Dessert,Desserts & Sweets,120,Non-Veg,"rich baked egg custard, caramelized sugar glaze, Madagascar vanilla",sweet comfort,/images/food/chocolate-dessert.svg,4.0
+233,26,Ragi Jaggery Ladoo,Dessert,Desserts & Sweets,60,Vegan,"roasted finger millet, organic jaggery, sesame, cardamom",sweet healthy,/images/food/gulab-jamun.svg,4.0
+234,26,Kulfi Falooda,Dessert,Desserts & Sweets,115,Veg,"cardamom kulfi, vermicelli, basil seeds, rose syrup",sweet,/images/food/gulab-jamun.svg,5.0
+235,27,Mediterranean Greek Salad,Salad,Healthy & Salads,170,Veg,"cucumber, feta cheese, kalamata olives, cherry tomatoes, oregano",healthy,/images/food/salad-bowl.svg,4.03
+236,27,Mediterranean Greek Salad,Salad,Healthy & Salads,150,Veg,"cucumber, feta cheese, kalamata olives, cherry tomatoes, oregano",healthy,/images/food/salad-bowl.svg,2.0
+237,27,Grilled Tofu Buddha Bowl,Bowl,Healthy & Salads,185,Vegan,"brown rice, sesame tofu, edamame, steamed broccoli, miso dressing",healthy comfort,/images/food/salad-bowl.svg,3.33
+238,27,High-Protein Chicken Salad,Salad,Healthy & Salads,215,Non-Veg,"herb grilled chicken, baby spinach, boiled egg, olive oil vinaigrette",healthy,/images/food/salad-bowl.svg,3.0
+239,27,Peri Peri Grilled Chicken Bowl,Bowl,Healthy & Salads,215,Non-Veg,"brown rice, peri peri chicken breast, roasted peppers, corn salsa",healthy spicy comfort,/images/food/salad-bowl.svg,2.5
+240,27,Natu Kodi Pulusu & Ragi Sangati,Main Course,South Indian,210,Non-Veg,"country chicken, red chillies, coriander seeds, tamarind, millet",spicy comfort,/images/food/biryani.jpg,4.0
+241,27,Gongura Mutton Biryani,Biryani,South Indian,245,Non-Veg,"basmati rice, tender mutton, sorrel leaves, saffron, whole spices",spicy,/images/food/biryani.jpg,5.0
+242,27,Rayalaseema Ragi Sangati,Main Course,South Indian,145,Vegan,"finger millet balls, spicy lentil curry, sesame oil, garlic",comfort healthy spicy,/images/food/biryani.jpg,4.55
+243,27,Pesto Fusilli Bowl,Pasta,Italian,240,Veg,"fusilli, basil pine nut pesto, cherry tomatoes, olive oil",healthy,/images/food/pasta.svg,4.0
+244,28,Rasmalai Duo,Dessert,Desserts & Sweets,120,Veg,"soft cottage cheese patties, chilled saffron milk, pistachios",sweet comfort,/images/food/gulab-jamun.svg,4.17
+245,28,Kulfi Falooda,Dessert,Desserts & Sweets,100,Veg,"cardamom kulfi, vermicelli, basil seeds, rose syrup",sweet,/images/food/gulab-jamun.svg,4.14
+246,28,Mango Chia Pudding,Dessert,Desserts & Sweets,95,Vegan,"chia seeds, coconut milk, Alphonso mango puree, mint",sweet healthy,/images/food/curry-naan.jpg,3.75
+247,28,Eggnog Caramel Custard,Dessert,Desserts & Sweets,140,Non-Veg,"rich baked egg custard, caramelized sugar glaze, Madagascar vanilla",sweet comfort,/images/food/chocolate-dessert.svg,4.27
+248,28,Eggnog Caramel Custard,Dessert,Desserts & Sweets,115,Non-Veg,"rich baked egg custard, caramelized sugar glaze, Madagascar vanilla",sweet comfort,/images/food/chocolate-dessert.svg,3.97
+249,28,Paneer Butter Masala,Main Course,North Indian,205,Veg,"cottage cheese, tomato puree, butter, cream, kasuri methi",comfort,/images/food/curry-naan.jpg,4.0
+250,28,Mutton Rogan Josh,Main Course,North Indian,280,Non-Veg,"slow-braised lamb, Kashmiri red chilli, fennel, ginger, yogurt",spicy,/images/food/curry-naan.jpg,3.75
+251,28,Dal Tadka,Main Course,North Indian,125,Vegan,"yellow lentils, cumin, garlic, dried red chilli, turmeric, coriander",comfort healthy,/images/food/curry-naan.jpg,3.4
+252,28,Spiced Ginger Jaggery Cake,Dessert,Desserts & Sweets,95,Vegan,"whole wheat, fresh ginger spice, organic jaggery, cinnamon",sweet spicy,/images/food/chocolate-dessert.svg,4.33
+253,29,Rava Dosa,Breakfast,South Indian,70,Veg,"semolina, rice flour, cumin, green chilli, onions, coriander",comfort,/images/food/dosa.svg,4.38
+254,29,Ghee Roast Dosa,Breakfast,South Indian,90,Veg,"crispy dosa batter, clarified butter, gun powder spice, chutney",comfort,/images/food/dosa.svg,4.43
+255,29,Pesarattu Upma,Breakfast,South Indian,80,Vegan,"green moong dal crepe, semolina upma, ginger, green chilli",healthy comfort spicy,/images/food/dosa.svg,4.8
+256,29,Egg Dosa,Breakfast,South Indian,95,Non-Veg,"crispy dosa topped with spiced beaten egg, black pepper, onions",comfort,/images/food/dosa.svg,4.36
+257,29,Chettinad Chicken Curry,Main Course,South Indian,210,Non-Veg,"chicken, roasted coconut, black pepper, fennel, star anise, curry leaves",spicy,/images/food/curry-naan.jpg,4.22
+258,29,Peri Peri Chicken Pasta,Pasta,Italian,230,Non-Veg,"penne pasta, fiery peri peri grilled chicken, garlic tomato cream",spicy comfort,/images/food/pasta.svg,4.45
+259,29,Peri Peri Chicken Pasta,Pasta,Italian,255,Non-Veg,"penne pasta, fiery peri peri grilled chicken, garlic tomato cream",spicy comfort,/images/food/pasta.svg,4.0
+260,29,Penne Arrabbiata,Pasta,Italian,175,Vegan,"penne pasta, spicy garlic tomato chili sauce, parsley, olive oil",spicy comfort,/images/food/pasta.svg,3.4
+261,29,Choco Hazelnut Shake,Beverage,Fast Food,130,Veg,"chilled cocoa milkshake, roasted hazelnut, whipped cream",sweet comfort,/images/food/chocolate-dessert.svg,4.0
+262,30,Paneer Butter Masala,Main Course,North Indian,205,Veg,"cottage cheese, tomato puree, butter, cream, kasuri methi",comfort,/images/food/curry-naan.jpg,3.0
+263,30,Chole Bhature,Main Course,North Indian,110,Veg,"spiced chickpeas, puffed fried bread, pickled onions, amchur",comfort spicy,/images/food/curry-naan.jpg,4.0
+264,30,Rajma Chawal Bowl,Rice,North Indian,155,Vegan,"red kidney beans, tomato gravy, cumin steamed rice, onion rings",comfort healthy,/images/food/salad-bowl.svg,3.0
+265,30,Butter Chicken,Main Course,North Indian,230,Non-Veg,"tandoori chicken, velvety tomato makhani gravy, butter, fenugreek",comfort,/images/food/curry-naan.jpg,4.32
+266,30,Hyderabadi Chicken Biryani,Biryani,North Indian,185,Non-Veg,"long grain basmati rice, marinated chicken, fried onions, mint, saffron",spicy comfort,/images/food/biryani.jpg,4.66
+267,30,Veg Hakka Noodles,Noodles,Chinese,125,Vegan,"wok-tossed noodles, cabbage, carrots, soy sauce, spring onions",comfort,/images/food/chinese-wok.jpg,3.67
+268,30,Chilli Chicken Gravy,Main Course,Chinese,210,Non-Veg,"crispy chicken cubes, green chillies, soy garlic pepper sauce",spicy,/images/food/chinese-wok.jpg,4.33
+269,30,Veg Hakka Noodles,Noodles,Chinese,110,Vegan,"wok-tossed noodles, cabbage, carrots, soy sauce, spring onions",comfort,/images/food/chinese-wok.jpg,3.0
+270,30,Warm Gulab Jamun,Dessert,Desserts & Sweets,65,Veg,"milk solids dumplings, cardamom rose sugar syrup, pistachios",sweet comfort,/images/food/gulab-jamun.svg,4.33
+271,31,Margherita Pizza,Pizza,Italian,190,Veg,"san marzano tomato sauce, fresh mozzarella, sweet basil, olive oil",comfort,/images/food/pizza.jpg,4.0
+272,31,Creamy Alfredo Pasta,Pasta,Italian,185,Veg,"fettuccine, parmesan cream sauce, garlic, broccoli, black pepper",comfort,/images/food/pasta.svg,4.71
+273,31,Penne Arrabbiata,Pasta,Italian,175,Vegan,"penne pasta, spicy garlic tomato chili sauce, parsley, olive oil",spicy comfort,/images/food/pasta.svg,3.2
+274,31,Grilled Chicken Herb Pizza,Pizza,Italian,230,Non-Veg,"stone-baked crust, herb roasted chicken, caramelized onions, olives",comfort healthy,/images/food/pizza.jpg,4.04
+275,31,Chicken Pepperoni Pizza,Pizza,Italian,275,Non-Veg,"crispy crust, mozzarella, smoked chicken pepperoni, chili flakes",spicy comfort,/images/food/pizza.jpg,4.1
+276,31,Spicy Paneer Wrap,Wrap,Fast Food,115,Veg,"tortilla wrap, grilled paneer, chipotle mayo, shredded cabbage",spicy comfort,/images/food/burger-wrap.svg,4.0
+277,31,Chicken Shawarma Roll,Wrap,Fast Food,140,Non-Veg,"roasted spiced chicken strips, garlic toum, pickled veggies, pita",comfort spicy,/images/food/burger-wrap.svg,3.0
+278,31,Loaded Peri Peri Fries,Sides,Fast Food,90,Vegan,"crispy potato fries, african peri peri spice, herbs",spicy,/images/food/burger-wrap.svg,4.44
+279,31,Double Ka Meetha,Dessert,Desserts & Sweets,90,Veg,"fried bread pudding, saffron rabri, almonds, rose water",sweet comfort,/images/food/gulab-jamun.svg,4.75
+280,32,Chilli Paneer Dry,Starter,Chinese,195,Veg,"crispy cottage cheese, green chillies, soy sauce, capsicum",spicy,/images/food/chinese-wok.jpg,3.8
+281,32,Chilli Paneer Dry,Starter,Chinese,180,Veg,"crispy cottage cheese, green chillies, soy sauce, capsicum",spicy,/images/food/chinese-wok.jpg,3.83
+282,32,Gobi Manchurian,Starter,Chinese,135,Vegan,"crispy cauliflower florets, ginger garlic soy glaze, scallions",spicy comfort,/images/food/chinese-wok.jpg,4.0
+283,32,Chicken Manchurian Noodles,Noodles,Chinese,155,Non-Veg,"noodles, tender chicken dumplings, garlic soy chili sauce",spicy comfort,/images/food/chinese-wok.jpg,4.67
+284,32,Schezwan Chicken Fried Rice,Rice,Chinese,160,Non-Veg,"wok-fried rice, diced chicken, egg, fiery schezwan chilli sauce",spicy comfort,/images/food/chinese-wok.jpg,4.5
+285,32,Millet Khichdi Bowl,Bowl,Healthy & Salads,135,Vegan,"foxtail millet, moong dal, carrots, cumin, ginger, turmeric",healthy comfort,/images/food/biryani.jpg,4.0
+286,32,Lemon Herb Fish & Quinoa,Main Course,Healthy & Salads,240,Non-Veg,"pan-seared white fish, lemon garlic herbs, steamed quinoa, greens",healthy comfort,/images/food/salad-bowl.svg,4.14
+287,32,Millet Khichdi Bowl,Bowl,Healthy & Salads,110,Vegan,"foxtail millet, moong dal, carrots, cumin, ginger, turmeric",healthy comfort,/images/food/biryani.jpg,3.5
+288,32,Mango Chia Pudding,Dessert,Desserts & Sweets,95,Vegan,"chia seeds, coconut milk, Alphonso mango puree, mint",sweet healthy,/images/food/curry-naan.jpg,4.5
+289,33,Spicy Paneer Wrap,Wrap,Fast Food,120,Veg,"tortilla wrap, grilled paneer, chipotle mayo, shredded cabbage",spicy comfort,/images/food/burger-wrap.svg,3.6
+290,33,Cheese Corn Sandwich,Sandwich,Fast Food,85,Veg,"sweet corn, melted mozzarella, oregano, grilled bread",comfort,/images/food/burger-wrap.svg,3.0
+291,33,Loaded Peri Peri Fries,Sides,Fast Food,95,Vegan,"crispy potato fries, african peri peri spice, herbs",spicy,/images/food/burger-wrap.svg,2.6
+292,33,Crispy Chicken Burger,Burger,Fast Food,140,Non-Veg,"fried spiced chicken fillet, coleslaw, pickles, brioche bun",comfort spicy,/images/food/burger-wrap.svg,4.55
+293,33,Fiery Nashville Chicken Wings,Starter,Fast Food,205,Non-Veg,crispy chicken wings tossed in cayenne garlic hot glaze,spicy,/images/food/chicken-grill.svg,3.0
+294,33,Belgian Dark Chocolate Brownie,Dessert,Desserts & Sweets,145,Veg,"dark cocoa, walnuts, butter, espresso chocolate ganache",sweet comfort,/images/food/chocolate-dessert.svg,4.57
+295,33,Eggnog Caramel Custard,Dessert,Desserts & Sweets,125,Non-Veg,"rich baked egg custard, caramelized sugar glaze, Madagascar vanilla",sweet comfort,/images/food/chocolate-dessert.svg,3.0
+296,33,Vegan Coconut Gelato,Dessert,Desserts & Sweets,140,Vegan,"organic coconut cream, vanilla bean, toasted coconut flakes",sweet,/images/food/chocolate-dessert.svg,3.0
+297,33,Rajma Chawal Bowl,Rice,North Indian,115,Vegan,"red kidney beans, tomato gravy, cumin steamed rice, onion rings",comfort healthy,/images/food/salad-bowl.svg,4.0
+298,34,Mediterranean Greek Salad,Salad,Healthy & Salads,135,Veg,"cucumber, feta cheese, kalamata olives, cherry tomatoes, oregano",healthy,/images/food/salad-bowl.svg,3.0
+299,34,Mediterranean Greek Salad,Salad,Healthy & Salads,135,Veg,"cucumber, feta cheese, kalamata olives, cherry tomatoes, oregano",healthy,/images/food/salad-bowl.svg,4.0
+300,34,Oats Berry Smoothie Bowl,Breakfast,Healthy & Salads,140,Vegan,"rolled oats, almond milk, blueberries, chia seeds, banana",healthy sweet,/images/food/salad-bowl.svg,3.78
+301,34,Peri Peri Grilled Chicken Bowl,Bowl,Healthy & Salads,245,Non-Veg,"brown rice, peri peri chicken breast, roasted peppers, corn salsa",healthy spicy comfort,/images/food/salad-bowl.svg,4.89
+302,34,Lemon Herb Fish & Quinoa,Main Course,Healthy & Salads,205,Non-Veg,"pan-seared white fish, lemon garlic herbs, steamed quinoa, greens",healthy comfort,/images/food/salad-bowl.svg,2.0
+303,34,Ghee Roast Dosa,Breakfast,South Indian,95,Veg,"crispy dosa batter, clarified butter, gun powder spice, chutney",comfort,/images/food/dosa.svg,4.0
+304,34,Egg Dosa,Breakfast,South Indian,110,Non-Veg,"crispy dosa topped with spiced beaten egg, black pepper, onions",comfort,/images/food/dosa.svg,3.0
+305,34,Andhra Karam Dosa,Breakfast,South Indian,105,Vegan,"crispy rice dosa, fiery red chilli garlic karam chutney, onions",spicy comfort,/images/food/dosa.svg,4.09
+306,34,Vegan Coconut Gelato,Dessert,Desserts & Sweets,115,Vegan,"organic coconut cream, vanilla bean, toasted coconut flakes",sweet,/images/food/chocolate-dessert.svg,4.4
+307,35,Warm Gulab Jamun,Dessert,Desserts & Sweets,80,Veg,"milk solids dumplings, cardamom rose sugar syrup, pistachios",sweet comfort,/images/food/gulab-jamun.svg,3.6
+308,35,Double Ka Meetha,Dessert,Desserts & Sweets,85,Veg,"fried bread pudding, saffron rabri, almonds, rose water",sweet comfort,/images/food/gulab-jamun.svg,4.56
+309,35,Spiced Ginger Jaggery Cake,Dessert,Desserts & Sweets,80,Vegan,"whole wheat, fresh ginger spice, organic jaggery, cinnamon",sweet spicy,/images/food/chocolate-dessert.svg,4.0
+310,35,Eggnog Caramel Custard,Dessert,Desserts & Sweets,120,Non-Veg,"rich baked egg custard, caramelized sugar glaze, Madagascar vanilla",sweet comfort,/images/food/chocolate-dessert.svg,4.22
+311,35,Eggnog Caramel Custard,Dessert,Desserts & Sweets,120,Non-Veg,"rich baked egg custard, caramelized sugar glaze, Madagascar vanilla",sweet comfort,/images/food/chocolate-dessert.svg,4.26
+312,35,Hyderabadi Chicken Biryani,Biryani,North Indian,185,Non-Veg,"long grain basmati rice, marinated chicken, fried onions, mint, saffron",spicy comfort,/images/food/biryani.jpg,5.0
+313,35,Butter Chicken,Main Course,North Indian,230,Non-Veg,"tandoori chicken, velvety tomato makhani gravy, butter, fenugreek",comfort,/images/food/curry-naan.jpg,5.0
+314,35,Kadai Mushroom,Main Course,North Indian,160,Vegan,"button mushrooms, capsicum, crushed coriander, tomato onion masala",spicy,/images/food/curry-naan.jpg,4.33
+315,35,Schezwan Chicken Fried Rice,Rice,Chinese,180,Non-Veg,"wok-fried rice, diced chicken, egg, fiery schezwan chilli sauce",spicy comfort,/images/food/chinese-wok.jpg,3.75
+316,36,Rava Dosa,Breakfast,South Indian,70,Veg,"semolina, rice flour, cumin, green chilli, onions, coriander",comfort,/images/food/dosa.svg,4.2
+317,36,Ghee Roast Dosa,Breakfast,South Indian,95,Veg,"crispy dosa batter, clarified butter, gun powder spice, chutney",comfort,/images/food/dosa.svg,4.0
+318,36,Idli Vada Combo,Breakfast,South Indian,70,Vegan,"steamed rice cakes, lentil fritters, coconut chutney, sambar",comfort healthy,/images/food/idli-vada.svg,4.06
+319,36,Natu Kodi Pulusu & Ragi Sangati,Main Course,South Indian,260,Non-Veg,"country chicken, red chillies, coriander seeds, tamarind, millet",spicy comfort,/images/food/biryani.jpg,3.0
+320,36,Gongura Mutton Biryani,Biryani,South Indian,335,Non-Veg,"basmati rice, tender mutton, sorrel leaves, saffron, whole spices",spicy,/images/food/biryani.jpg,4.29
+321,36,Penne Arrabbiata,Pasta,Italian,165,Vegan,"penne pasta, spicy garlic tomato chili sauce, parsley, olive oil",spicy comfort,/images/food/pasta.svg,3.25
+322,36,Chicken Pepperoni Pizza,Pizza,Italian,230,Non-Veg,"crispy crust, mozzarella, smoked chicken pepperoni, chili flakes",spicy comfort,/images/food/pizza.jpg,3.99
+323,36,Vegan Roasted Veggie Pizza,Pizza,Italian,190,Vegan,"thin crust, tomato basil sauce, zucchini, olives, bell peppers, cashew cheese",healthy comfort,/images/food/pizza.jpg,3.5
+324,36,Kulfi Falooda,Dessert,Desserts & Sweets,110,Veg,"cardamom kulfi, vermicelli, basil seeds, rose syrup",sweet,/images/food/gulab-jamun.svg,3.5
+325,37,Palak Paneer,Main Course,North Indian,185,Veg,"spinach puree, cottage cheese cubes, garlic, cumin, ginger",healthy comfort,/images/food/curry-naan.jpg,4.0
+326,37,Tandoori Paneer Tikka,Starter,North Indian,155,Veg,"chargrilled cottage cheese, yogurt marinade, bell peppers, chaat masala",spicy healthy,/images/food/curry-naan.jpg,4.0
+327,37,Veg Dum Biryani,Biryani,North Indian,150,Vegan,"basmati rice, mixed vegetables, mint, saffron, whole garam masala",spicy comfort,/images/food/biryani.jpg,3.5
+328,37,Chicken Tikka Masala,Main Course,North Indian,240,Non-Veg,"chargrilled chicken tikka, spiced onion tomato masala, cream",spicy comfort,/images/food/curry-naan.jpg,3.77
+329,37,Mutton Rogan Josh,Main Course,North Indian,295,Non-Veg,"slow-braised lamb, Kashmiri red chilli, fennel, ginger, yogurt",spicy,/images/food/curry-naan.jpg,5.0
+330,37,Chicken Clear Noodle Soup,Soup,Chinese,140,Non-Veg,"slow-simmered chicken broth, soft noodles, bok choy, ginger",comfort healthy,/images/food/chinese-wok.jpg,4.35
+331,37,Schezwan Chicken Fried Rice,Rice,Chinese,190,Non-Veg,"wok-fried rice, diced chicken, egg, fiery schezwan chilli sauce",spicy comfort,/images/food/chinese-wok.jpg,4.5
+332,37,Gobi Manchurian,Starter,Chinese,130,Vegan,"crispy cauliflower florets, ginger garlic soy glaze, scallions",spicy comfort,/images/food/chinese-wok.jpg,3.5
+333,37,Lemon Herb Fish & Quinoa,Main Course,Healthy & Salads,205,Non-Veg,"pan-seared white fish, lemon garlic herbs, steamed quinoa, greens",healthy comfort,/images/food/salad-bowl.svg,3.0
+334,38,Pesto Fusilli Bowl,Pasta,Italian,220,Veg,"fusilli, basil pine nut pesto, cherry tomatoes, olive oil",healthy,/images/food/pasta.svg,4.62
+335,38,Tiramisu Cup,Dessert,Italian,110,Veg,"espresso soaked sponge, mascarpone cream, dark cocoa dusting",sweet comfort,/images/food/chocolate-dessert.svg,4.72
+336,38,Vegan Roasted Veggie Pizza,Pizza,Italian,210,Vegan,"thin crust, tomato basil sauce, zucchini, olives, bell peppers, cashew cheese",healthy comfort,/images/food/pizza.jpg,4.0
+337,38,Classic Chicken Lasagna,Main Course,Italian,240,Non-Veg,"layered pasta sheets, minced chicken ragu, bechamel, mozzarella",comfort,/images/food/pasta.svg,4.79
+338,38,Grilled Chicken Herb Pizza,Pizza,Italian,220,Non-Veg,"stone-baked crust, herb roasted chicken, caramelized onions, olives",comfort healthy,/images/food/pizza.jpg,4.4
+339,38,Cheese Corn Sandwich,Sandwich,Fast Food,95,Veg,"sweet corn, melted mozzarella, oregano, grilled bread",comfort,/images/food/burger-wrap.svg,3.75
+340,38,Fiery Nashville Chicken Wings,Starter,Fast Food,195,Non-Veg,crispy chicken wings tossed in cayenne garlic hot glaze,spicy,/images/food/chicken-grill.svg,4.0
+341,38,Vegan Falafel Pita,Wrap,Fast Food,130,Vegan,"chickpea falafel, hummus, pickled turnip, tahini, pita bread",healthy comfort,/images/food/burger-wrap.svg,3.17
+342,38,Spiced Ginger Jaggery Cake,Dessert,Desserts & Sweets,90,Vegan,"whole wheat, fresh ginger spice, organic jaggery, cinnamon",sweet spicy,/images/food/chocolate-dessert.svg,4.6
+343,39,Chilli Paneer Dry,Starter,Chinese,160,Veg,"crispy cottage cheese, green chillies, soy sauce, capsicum",spicy,/images/food/chinese-wok.jpg,5.0
+344,39,Chilli Paneer Dry,Starter,Chinese,145,Veg,"crispy cottage cheese, green chillies, soy sauce, capsicum",spicy,/images/food/chinese-wok.jpg,5.0
+345,39,Crispy Honey Chilli Potato,Starter,Chinese,135,Vegan,"fried potato fingers, sesame seeds, sweet chili garlic glaze",sweet spicy,/images/food/chinese-wok.jpg,4.0
+346,39,Chicken Clear Noodle Soup,Soup,Chinese,150,Non-Veg,"slow-simmered chicken broth, soft noodles, bok choy, ginger",comfort healthy,/images/food/chinese-wok.jpg,4.67
+347,39,Chicken Manchurian Noodles,Noodles,Chinese,185,Non-Veg,"noodles, tender chicken dumplings, garlic soy chili sauce",spicy comfort,/images/food/chinese-wok.jpg,5.0
+348,39,Avocado Sourdough Toast,Breakfast,Healthy & Salads,165,Vegan,"artisan sourdough, smashed avocado, chili flakes, microgreens",healthy spicy,/images/food/salad-bowl.svg,3.88
+349,39,High-Protein Chicken Salad,Salad,Healthy & Salads,175,Non-Veg,"herb grilled chicken, baby spinach, boiled egg, olive oil vinaigrette",healthy,/images/food/salad-bowl.svg,3.93
+350,39,Grilled Tofu Buddha Bowl,Bowl,Healthy & Salads,185,Vegan,"brown rice, sesame tofu, edamame, steamed broccoli, miso dressing",healthy comfort,/images/food/salad-bowl.svg,4.0
+351,39,Rayalaseema Ragi Sangati,Main Course,South Indian,140,Vegan,"finger millet balls, spicy lentil curry, sesame oil, garlic",comfort healthy spicy,/images/food/biryani.jpg,4.25
+352,40,Classic Veg Burger,Burger,Fast Food,115,Veg,"crispy vegetable patty, lettuce, tomato, cheddar, sesame bun",comfort,/images/food/burger-wrap.svg,3.5
+353,40,Spicy Paneer Wrap,Wrap,Fast Food,125,Veg,"tortilla wrap, grilled paneer, chipotle mayo, shredded cabbage",spicy comfort,/images/food/burger-wrap.svg,5.0
+354,40,Vegan Falafel Pita,Wrap,Fast Food,150,Vegan,"chickpea falafel, hummus, pickled turnip, tahini, pita bread",healthy comfort,/images/food/burger-wrap.svg,3.67
+355,40,Grilled Chicken Club Sandwich,Sandwich,Fast Food,160,Non-Veg,"toasted bread, grilled chicken breast, egg, lettuce, mustard",comfort healthy,/images/food/burger-wrap.svg,4.33
+356,40,Crispy Chicken Burger,Burger,Fast Food,125,Non-Veg,"fried spiced chicken fillet, coleslaw, pickles, brioche bun",comfort spicy,/images/food/burger-wrap.svg,5.0
+357,40,Warm Gulab Jamun,Dessert,Desserts & Sweets,65,Veg,"milk solids dumplings, cardamom rose sugar syrup, pistachios",sweet comfort,/images/food/gulab-jamun.svg,4.4
+358,40,Eggnog Caramel Custard,Dessert,Desserts & Sweets,120,Non-Veg,"rich baked egg custard, caramelized sugar glaze, Madagascar vanilla",sweet comfort,/images/food/chocolate-dessert.svg,4.0
+359,40,Mango Chia Pudding,Dessert,Desserts & Sweets,105,Vegan,"chia seeds, coconut milk, Alphonso mango puree, mint",sweet healthy,/images/food/curry-naan.jpg,3.75
+360,40,Warm Gulab Jamun,Dessert,Desserts & Sweets,85,Veg,"milk solids dumplings, cardamom rose sugar syrup, pistachios",sweet comfort,/images/food/gulab-jamun.svg,4.0
+361,41,Mediterranean Greek Salad,Salad,Healthy & Salads,160,Veg,"cucumber, feta cheese, kalamata olives, cherry tomatoes, oregano",healthy,/images/food/salad-bowl.svg,4.27
+362,41,Mediterranean Greek Salad,Salad,Healthy & Salads,135,Veg,"cucumber, feta cheese, kalamata olives, cherry tomatoes, oregano",healthy,/images/food/salad-bowl.svg,2.0
+363,41,Avocado Sourdough Toast,Breakfast,Healthy & Salads,140,Vegan,"artisan sourdough, smashed avocado, chili flakes, microgreens",healthy spicy,/images/food/salad-bowl.svg,4.0
+364,41,Lemon Herb Fish & Quinoa,Main Course,Healthy & Salads,275,Non-Veg,"pan-seared white fish, lemon garlic herbs, steamed quinoa, greens",healthy comfort,/images/food/salad-bowl.svg,4.56
+365,41,High-Protein Chicken Salad,Salad,Healthy & Salads,215,Non-Veg,"herb grilled chicken, baby spinach, boiled egg, olive oil vinaigrette",healthy,/images/food/salad-bowl.svg,2.0
+366,41,Curd Rice,Rice,South Indian,75,Veg,"soft cooked rice, yogurt, mustard seeds, pomegranate, curry leaves",comfort healthy,/images/food/idli-vada.svg,4.67
+367,41,Natu Kodi Pulusu & Ragi Sangati,Main Course,South Indian,250,Non-Veg,"country chicken, red chillies, coriander seeds, tamarind, millet",spicy comfort,/images/food/biryani.jpg,2.5
+368,41,Pesarattu Upma,Breakfast,South Indian,85,Vegan,"green moong dal crepe, semolina upma, ginger, green chilli",healthy comfort spicy,/images/food/dosa.svg,4.5
+369,41,Classic Chicken Lasagna,Main Course,Italian,290,Non-Veg,"layered pasta sheets, minced chicken ragu, bechamel, mozzarella",comfort,/images/food/pasta.svg,4.58
+370,42,Belgian Dark Chocolate Brownie,Dessert,Desserts & Sweets,145,Veg,"dark cocoa, walnuts, butter, espresso chocolate ganache",sweet comfort,/images/food/chocolate-dessert.svg,3.6
+371,42,Rasmalai Duo,Dessert,Desserts & Sweets,90,Veg,"soft cottage cheese patties, chilled saffron milk, pistachios",sweet comfort,/images/food/gulab-jamun.svg,5.0
+372,42,Ragi Jaggery Ladoo,Dessert,Desserts & Sweets,70,Vegan,"roasted finger millet, organic jaggery, sesame, cardamom",sweet healthy,/images/food/gulab-jamun.svg,5.0
+373,42,Eggnog Caramel Custard,Dessert,Desserts & Sweets,140,Non-Veg,"rich baked egg custard, caramelized sugar glaze, Madagascar vanilla",sweet comfort,/images/food/chocolate-dessert.svg,4.0
+374,42,Eggnog Caramel Custard,Dessert,Desserts & Sweets,115,Non-Veg,"rich baked egg custard, caramelized sugar glaze, Madagascar vanilla",sweet comfort,/images/food/chocolate-dessert.svg,4.88
+375,42,Paneer Butter Masala,Main Course,North Indian,180,Veg,"cottage cheese, tomato puree, butter, cream, kasuri methi",comfort,/images/food/curry-naan.jpg,4.0
+376,42,Chicken Tikka Masala,Main Course,North Indian,205,Non-Veg,"chargrilled chicken tikka, spiced onion tomato masala, cream",spicy comfort,/images/food/curry-naan.jpg,4.33
+377,42,Rajma Chawal Bowl,Rice,North Indian,140,Vegan,"red kidney beans, tomato gravy, cumin steamed rice, onion rings",comfort healthy,/images/food/salad-bowl.svg,3.0
+378,42,Mango Chia Pudding,Dessert,Desserts & Sweets,95,Vegan,"chia seeds, coconut milk, Alphonso mango puree, mint",sweet healthy,/images/food/curry-naan.jpg,4.6
+379,43,Rava Dosa,Breakfast,South Indian,100,Veg,"semolina, rice flour, cumin, green chilli, onions, coriander",comfort,/images/food/dosa.svg,4.25
+380,43,Ghee Roast Dosa,Breakfast,South Indian,110,Veg,"crispy dosa batter, clarified butter, gun powder spice, chutney",comfort,/images/food/dosa.svg,3.83
+381,43,Rayalaseema Ragi Sangati,Main Course,South Indian,135,Vegan,"finger millet balls, spicy lentil curry, sesame oil, garlic",comfort healthy spicy,/images/food/biryani.jpg,4.29
+382,43,Chicken Ghee Roast,Starter,South Indian,230,Non-Veg,"succulent chicken, roasted red chillies, clarified butter, curry leaves",spicy comfort,/images/food/chicken-grill.svg,3.5
+383,43,Egg Dosa,Breakfast,South Indian,100,Non-Veg,"crispy dosa topped with spiced beaten egg, black pepper, onions",comfort,/images/food/dosa.svg,3.67
+384,43,Tiramisu Cup,Dessert,Italian,110,Veg,"espresso soaked sponge, mascarpone cream, dark cocoa dusting",sweet comfort,/images/food/chocolate-dessert.svg,3.25
+385,43,Grilled Chicken Herb Pizza,Pizza,Italian,230,Non-Veg,"stone-baked crust, herb roasted chicken, caramelized onions, olives",comfort healthy,/images/food/pizza.jpg,4.87
+386,43,Penne Arrabbiata,Pasta,Italian,200,Vegan,"penne pasta, spicy garlic tomato chili sauce, parsley, olive oil",spicy comfort,/images/food/pasta.svg,2.67
+387,43,Loaded Peri Peri Fries,Sides,Fast Food,95,Vegan,"crispy potato fries, african peri peri spice, herbs",spicy,/images/food/burger-wrap.svg,3.33
+388,44,Shahi Tukda,Dessert,North Indian,80,Veg,"toasted brioche, saffron thickened milk, pistachios, cardamom",sweet comfort,/images/food/gulab-jamun.svg,2.8
+389,44,Paneer Butter Masala,Main Course,North Indian,180,Veg,"cottage cheese, tomato puree, butter, cream, kasuri methi",comfort,/images/food/curry-naan.jpg,4.25
+390,44,Dal Tadka,Main Course,North Indian,150,Vegan,"yellow lentils, cumin, garlic, dried red chilli, turmeric, coriander",comfort healthy,/images/food/curry-naan.jpg,4.25
+391,44,Egg Curry & Jeera Rice,Combo,North Indian,165,Non-Veg,boiled eggs simmered in spiced onion gravy with cumin basmati rice,comfort spicy,/images/food/biryani.jpg,4.0
+392,44,Butter Chicken,Main Course,North Indian,240,Non-Veg,"tandoori chicken, velvety tomato makhani gravy, butter, fenugreek",comfort,/images/food/curry-naan.jpg,4.5
+393,44,Chicken Manchurian Noodles,Noodles,Chinese,185,Non-Veg,"noodles, tender chicken dumplings, garlic soy chili sauce",spicy comfort,/images/food/chinese-wok.jpg,3.5
+394,44,Chicken Manchurian Noodles,Noodles,Chinese,195,Non-Veg,"noodles, tender chicken dumplings, garlic soy chili sauce",spicy comfort,/images/food/chinese-wok.jpg,4.0
+395,44,Crispy Honey Chilli Potato,Starter,Chinese,140,Vegan,"fried potato fingers, sesame seeds, sweet chili garlic glaze",sweet spicy,/images/food/chinese-wok.jpg,3.67
+396,44,Vegan Coconut Gelato,Dessert,Desserts & Sweets,140,Vegan,"organic coconut cream, vanilla bean, toasted coconut flakes",sweet,/images/food/chocolate-dessert.svg,3.75
+397,45,Paneer Tikka Pizza,Pizza,Italian,180,Veg,"hand-tossed dough, mozzarella, spiced paneer, red onions, oregano",comfort spicy,/images/food/pizza.jpg,4.51
+398,45,Margherita Pizza,Pizza,Italian,155,Veg,"san marzano tomato sauce, fresh mozzarella, sweet basil, olive oil",comfort,/images/food/pizza.jpg,3.0
+399,45,Penne Arrabbiata,Pasta,Italian,185,Vegan,"penne pasta, spicy garlic tomato chili sauce, parsley, olive oil",spicy comfort,/images/food/pasta.svg,3.67
+400,45,Peri Peri Chicken Pasta,Pasta,Italian,230,Non-Veg,"penne pasta, fiery peri peri grilled chicken, garlic tomato cream",spicy comfort,/images/food/pasta.svg,4.74
+401,45,Classic Chicken Lasagna,Main Course,Italian,240,Non-Veg,"layered pasta sheets, minced chicken ragu, bechamel, mozzarella",comfort,/images/food/pasta.svg,3.0
+402,45,Crispy Chicken Burger,Burger,Fast Food,165,Non-Veg,"fried spiced chicken fillet, coleslaw, pickles, brioche bun",comfort spicy,/images/food/burger-wrap.svg,4.66
+403,45,Crispy Chicken Burger,Burger,Fast Food,165,Non-Veg,"fried spiced chicken fillet, coleslaw, pickles, brioche bun",comfort spicy,/images/food/burger-wrap.svg,5.0
+404,45,Loaded Peri Peri Fries,Sides,Fast Food,95,Vegan,"crispy potato fries, african peri peri spice, herbs",spicy,/images/food/burger-wrap.svg,4.33
+405,45,Rasmalai Duo,Dessert,Desserts & Sweets,110,Veg,"soft cottage cheese patties, chilled saffron milk, pistachios",sweet comfort,/images/food/gulab-jamun.svg,5.0
+406,46,Chilli Paneer Dry,Starter,Chinese,195,Veg,"crispy cottage cheese, green chillies, soy sauce, capsicum",spicy,/images/food/chinese-wok.jpg,4.0
+407,46,Chilli Paneer Dry,Starter,Chinese,145,Veg,"crispy cottage cheese, green chillies, soy sauce, capsicum",spicy,/images/food/chinese-wok.jpg,3.8
+408,46,Schezwan Fried Rice,Rice,Chinese,140,Vegan,"steamed rice, fiery schezwan chili paste, garlic, bell peppers",spicy comfort,/images/food/chinese-wok.jpg,4.0
+409,46,Chilli Chicken Gravy,Main Course,Chinese,210,Non-Veg,"crispy chicken cubes, green chillies, soy garlic pepper sauce",spicy,/images/food/chinese-wok.jpg,4.5
+410,46,Chicken Clear Noodle Soup,Soup,Chinese,140,Non-Veg,"slow-simmered chicken broth, soft noodles, bok choy, ginger",comfort healthy,/images/food/chinese-wok.jpg,4.0
+411,46,Peri Peri Grilled Chicken Bowl,Bowl,Healthy & Salads,225,Non-Veg,"brown rice, peri peri chicken breast, roasted peppers, corn salsa",healthy spicy comfort,/images/food/salad-bowl.svg,4.18
+412,46,Peri Peri Grilled Chicken Bowl,Bowl,Healthy & Salads,245,Non-Veg,"brown rice, peri peri chicken breast, roasted peppers, corn salsa",healthy spicy comfort,/images/food/salad-bowl.svg,4.77
+413,46,Oats Berry Smoothie Bowl,Breakfast,Healthy & Salads,165,Vegan,"rolled oats, almond milk, blueberries, chia seeds, banana",healthy sweet,/images/food/salad-bowl.svg,4.0
+414,46,Kulfi Falooda,Dessert,Desserts & Sweets,115,Veg,"cardamom kulfi, vermicelli, basil seeds, rose syrup",sweet,/images/food/gulab-jamun.svg,3.88
+415,47,Choco Hazelnut Shake,Beverage,Fast Food,120,Veg,"chilled cocoa milkshake, roasted hazelnut, whipped cream",sweet comfort,/images/food/chocolate-dessert.svg,4.2
+416,47,Classic Veg Burger,Burger,Fast Food,105,Veg,"crispy vegetable patty, lettuce, tomato, cheddar, sesame bun",comfort,/images/food/burger-wrap.svg,4.4
+417,47,Loaded Peri Peri Fries,Sides,Fast Food,100,Vegan,"crispy potato fries, african peri peri spice, herbs",spicy,/images/food/burger-wrap.svg,2.8
+418,47,Chicken Shawarma Roll,Wrap,Fast Food,135,Non-Veg,"roasted spiced chicken strips, garlic toum, pickled veggies, pita",comfort spicy,/images/food/burger-wrap.svg,5.0
+419,47,Grilled Chicken Club Sandwich,Sandwich,Fast Food,185,Non-Veg,"toasted bread, grilled chicken breast, egg, lettuce, mustard",comfort healthy,/images/food/burger-wrap.svg,3.33
+420,47,Ragi Jaggery Ladoo,Dessert,Desserts & Sweets,70,Vegan,"roasted finger millet, organic jaggery, sesame, cardamom",sweet healthy,/images/food/gulab-jamun.svg,3.67
+421,47,Eggnog Caramel Custard,Dessert,Desserts & Sweets,115,Non-Veg,"rich baked egg custard, caramelized sugar glaze, Madagascar vanilla",sweet comfort,/images/food/chocolate-dessert.svg,4.0
+422,47,Spiced Ginger Jaggery Cake,Dessert,Desserts & Sweets,80,Vegan,"whole wheat, fresh ginger spice, organic jaggery, cinnamon",sweet spicy,/images/food/chocolate-dessert.svg,3.88
+423,47,Rajma Chawal Bowl,Rice,North Indian,135,Vegan,"red kidney beans, tomato gravy, cumin steamed rice, onion rings",comfort healthy,/images/food/salad-bowl.svg,2.5
+424,48,Mediterranean Greek Salad,Salad,Healthy & Salads,185,Veg,"cucumber, feta cheese, kalamata olives, cherry tomatoes, oregano",healthy,/images/food/salad-bowl.svg,2.0
+425,48,Mediterranean Greek Salad,Salad,Healthy & Salads,185,Veg,"cucumber, feta cheese, kalamata olives, cherry tomatoes, oregano",healthy,/images/food/salad-bowl.svg,3.25
+426,48,Quinoa Chickpea Power Bowl,Salad,Healthy & Salads,170,Vegan,"tri-color quinoa, roasted chickpeas, avocado, lemon tahini dressing",healthy,/images/food/salad-bowl.svg,3.67
+427,48,High-Protein Chicken Salad,Salad,Healthy & Salads,175,Non-Veg,"herb grilled chicken, baby spinach, boiled egg, olive oil vinaigrette",healthy,/images/food/salad-bowl.svg,4.67
+428,48,Peri Peri Grilled Chicken Bowl,Bowl,Healthy & Salads,205,Non-Veg,"brown rice, peri peri chicken breast, roasted peppers, corn salsa",healthy spicy comfort,/images/food/salad-bowl.svg,4.9
+429,48,Masala Dosa,Breakfast,South Indian,75,Veg,"fermented rice batter, potato masala, mustard seeds, curry leaves, ghee",comfort,/images/food/dosa.svg,4.75
+430,48,Chicken Ghee Roast,Starter,South Indian,220,Non-Veg,"succulent chicken, roasted red chillies, clarified butter, curry leaves",spicy comfort,/images/food/chicken-grill.svg,4.19
+431,48,Idli Vada Combo,Breakfast,South Indian,55,Vegan,"steamed rice cakes, lentil fritters, coconut chutney, sambar",comfort healthy,/images/food/idli-vada.svg,4.23
+432,48,Spiced Ginger Jaggery Cake,Dessert,Desserts & Sweets,90,Vegan,"whole wheat, fresh ginger spice, organic jaggery, cinnamon",sweet spicy,/images/food/chocolate-dessert.svg,4.43
+433,49,Kulfi Falooda,Dessert,Desserts & Sweets,100,Veg,"cardamom kulfi, vermicelli, basil seeds, rose syrup",sweet,/images/food/gulab-jamun.svg,4.9
+434,49,Warm Gulab Jamun,Dessert,Desserts & Sweets,65,Veg,"milk solids dumplings, cardamom rose sugar syrup, pistachios",sweet comfort,/images/food/gulab-jamun.svg,4.57
+435,49,Vegan Coconut Gelato,Dessert,Desserts & Sweets,115,Vegan,"organic coconut cream, vanilla bean, toasted coconut flakes",sweet,/images/food/chocolate-dessert.svg,4.67
+436,49,Eggnog Caramel Custard,Dessert,Desserts & Sweets,125,Non-Veg,"rich baked egg custard, caramelized sugar glaze, Madagascar vanilla",sweet comfort,/images/food/chocolate-dessert.svg,4.17
+437,49,Eggnog Caramel Custard,Dessert,Desserts & Sweets,140,Non-Veg,"rich baked egg custard, caramelized sugar glaze, Madagascar vanilla",sweet comfort,/images/food/chocolate-dessert.svg,3.0
+438,49,Hyderabadi Chicken Biryani,Biryani,North Indian,185,Non-Veg,"long grain basmati rice, marinated chicken, fried onions, mint, saffron",spicy comfort,/images/food/biryani.jpg,4.3
+439,49,Egg Curry & Jeera Rice,Combo,North Indian,175,Non-Veg,boiled eggs simmered in spiced onion gravy with cumin basmati rice,comfort spicy,/images/food/biryani.jpg,2.0
+440,49,Veg Dum Biryani,Biryani,North Indian,170,Vegan,"basmati rice, mixed vegetables, mint, saffron, whole garam masala",spicy comfort,/images/food/biryani.jpg,3.67
+441,49,Crispy Honey Chilli Potato,Starter,Chinese,160,Vegan,"fried potato fingers, sesame seeds, sweet chili garlic glaze",sweet spicy,/images/food/chinese-wok.jpg,4.17
+442,50,Rava Dosa,Breakfast,South Indian,80,Veg,"semolina, rice flour, cumin, green chilli, onions, coriander",comfort,/images/food/dosa.svg,3.43
+443,50,Ghee Roast Dosa,Breakfast,South Indian,100,Veg,"crispy dosa batter, clarified butter, gun powder spice, chutney",comfort,/images/food/dosa.svg,4.0
+444,50,Andhra Karam Dosa,Breakfast,South Indian,95,Vegan,"crispy rice dosa, fiery red chilli garlic karam chutney, onions",spicy comfort,/images/food/dosa.svg,4.4
+445,50,Chettinad Chicken Curry,Main Course,South Indian,230,Non-Veg,"chicken, roasted coconut, black pepper, fennel, star anise, curry leaves",spicy,/images/food/curry-naan.jpg,4.46
+446,50,Natu Kodi Pulusu & Ragi Sangati,Main Course,South Indian,240,Non-Veg,"country chicken, red chillies, coriander seeds, tamarind, millet",spicy comfort,/images/food/biryani.jpg,4.11
+447,50,Chicken Pepperoni Pizza,Pizza,Italian,230,Non-Veg,"crispy crust, mozzarella, smoked chicken pepperoni, chili flakes",spicy comfort,/images/food/pizza.jpg,4.0
+448,50,Classic Chicken Lasagna,Main Course,Italian,210,Non-Veg,"layered pasta sheets, minced chicken ragu, bechamel, mozzarella",comfort,/images/food/pasta.svg,4.85
+449,50,Vegan Roasted Veggie Pizza,Pizza,Italian,170,Vegan,"thin crust, tomato basil sauce, zucchini, olives, bell peppers, cashew cheese",healthy comfort,/images/food/pizza.jpg,3.5
+450,50,Warm Gulab Jamun,Dessert,Desserts & Sweets,80,Veg,"milk solids dumplings, cardamom rose sugar syrup, pistachios",sweet comfort,/images/food/gulab-jamun.svg,4.22
+451,51,Chole Bhature,Main Course,North Indian,125,Veg,"spiced chickpeas, puffed fried bread, pickled onions, amchur",comfort spicy,/images/food/curry-naan.jpg,4.5
+452,51,Palak Paneer,Main Course,North Indian,165,Veg,"spinach puree, cottage cheese cubes, garlic, cumin, ginger",healthy comfort,/images/food/curry-naan.jpg,5.0
+453,51,Kadai Mushroom,Main Course,North Indian,195,Vegan,"button mushrooms, capsicum, crushed coriander, tomato onion masala",spicy,/images/food/curry-naan.jpg,2.67
+454,51,Hyderabadi Chicken Biryani,Biryani,North Indian,230,Non-Veg,"long grain basmati rice, marinated chicken, fried onions, mint, saffron",spicy comfort,/images/food/biryani.jpg,4.67
+455,51,Chicken Tikka Masala,Main Course,North Indian,205,Non-Veg,"chargrilled chicken tikka, spiced onion tomato masala, cream",spicy comfort,/images/food/curry-naan.jpg,4.0
+456,51,Schezwan Fried Rice,Rice,Chinese,160,Vegan,"steamed rice, fiery schezwan chili paste, garlic, bell peppers",spicy comfort,/images/food/chinese-wok.jpg,3.4
+457,51,Chicken Clear Noodle Soup,Soup,Chinese,140,Non-Veg,"slow-simmered chicken broth, soft noodles, bok choy, ginger",comfort healthy,/images/food/chinese-wok.jpg,4.5
+458,51,Schezwan Fried Rice,Rice,Chinese,120,Vegan,"steamed rice, fiery schezwan chili paste, garlic, bell peppers",spicy comfort,/images/food/chinese-wok.jpg,4.2
+459,51,Kachumber Sprout Salad,Salad,Healthy & Salads,90,Vegan,"moong sprouts, cucumber, tomato, pomegranate, lemon, chaat masala",healthy spicy,/images/food/salad-bowl.svg,3.5
+460,52,Creamy Alfredo Pasta,Pasta,Italian,185,Veg,"fettuccine, parmesan cream sauce, garlic, broccoli, black pepper",comfort,/images/food/pasta.svg,3.0
+461,52,Pesto Fusilli Bowl,Pasta,Italian,220,Veg,"fusilli, basil pine nut pesto, cherry tomatoes, olive oil",healthy,/images/food/pasta.svg,3.0
+462,52,Vegan Roasted Veggie Pizza,Pizza,Italian,230,Vegan,"thin crust, tomato basil sauce, zucchini, olives, bell peppers, cashew cheese",healthy comfort,/images/food/pizza.jpg,2.5
+463,52,Chicken Pepperoni Pizza,Pizza,Italian,275,Non-Veg,"crispy crust, mozzarella, smoked chicken pepperoni, chili flakes",spicy comfort,/images/food/pizza.jpg,3.89
+464,52,Peri Peri Chicken Pasta,Pasta,Italian,255,Non-Veg,"penne pasta, fiery peri peri grilled chicken, garlic tomato cream",spicy comfort,/images/food/pasta.svg,3.5
+465,52,Vegan Falafel Pita,Wrap,Fast Food,130,Vegan,"chickpea falafel, hummus, pickled turnip, tahini, pita bread",healthy comfort,/images/food/burger-wrap.svg,4.5
+466,52,Grilled Chicken Club Sandwich,Sandwich,Fast Food,170,Non-Veg,"toasted bread, grilled chicken breast, egg, lettuce, mustard",comfort healthy,/images/food/burger-wrap.svg,4.37
+467,52,Vegan Falafel Pita,Wrap,Fast Food,150,Vegan,"chickpea falafel, hummus, pickled turnip, tahini, pita bread",healthy comfort,/images/food/burger-wrap.svg,3.0
+468,52,Mango Chia Pudding,Dessert,Desserts & Sweets,125,Vegan,"chia seeds, coconut milk, Alphonso mango puree, mint",sweet healthy,/images/food/curry-naan.jpg,3.4
+469,53,Chilli Paneer Dry,Starter,Chinese,180,Veg,"crispy cottage cheese, green chillies, soy sauce, capsicum",spicy,/images/food/chinese-wok.jpg,3.29
+470,53,Chilli Paneer Dry,Starter,Chinese,195,Veg,"crispy cottage cheese, green chillies, soy sauce, capsicum",spicy,/images/food/chinese-wok.jpg,4.22
+471,53,Hot and Sour Veg Soup,Soup,Chinese,100,Vegan,"tofu, shiitake mushrooms, bamboo shoots, white pepper, vinegar",healthy spicy,/images/food/chinese-wok.jpg,3.2
+472,53,Schezwan Chicken Fried Rice,Rice,Chinese,180,Non-Veg,"wok-fried rice, diced chicken, egg, fiery schezwan chilli sauce",spicy comfort,/images/food/chinese-wok.jpg,4.5
+473,53,Chilli Chicken Gravy,Main Course,Chinese,220,Non-Veg,"crispy chicken cubes, green chillies, soy garlic pepper sauce",spicy,/images/food/chinese-wok.jpg,5.0
+474,53,Mediterranean Greek Salad,Salad,Healthy & Salads,170,Veg,"cucumber, feta cheese, kalamata olives, cherry tomatoes, oregano",healthy,/images/food/salad-bowl.svg,4.78
+475,53,Lemon Herb Fish & Quinoa,Main Course,Healthy & Salads,240,Non-Veg,"pan-seared white fish, lemon garlic herbs, steamed quinoa, greens",healthy comfort,/images/food/salad-bowl.svg,4.65
+476,53,Avocado Sourdough Toast,Breakfast,Healthy & Salads,155,Vegan,"artisan sourdough, smashed avocado, chili flakes, microgreens",healthy spicy,/images/food/salad-bowl.svg,3.67
+477,53,Pesarattu Upma,Breakfast,South Indian,80,Vegan,"green moong dal crepe, semolina upma, ginger, green chilli",healthy comfort spicy,/images/food/dosa.svg,4.45
+478,54,Cheese Corn Sandwich,Sandwich,Fast Food,105,Veg,"sweet corn, melted mozzarella, oregano, grilled bread",comfort,/images/food/burger-wrap.svg,3.8
+479,54,Choco Hazelnut Shake,Beverage,Fast Food,120,Veg,"chilled cocoa milkshake, roasted hazelnut, whipped cream",sweet comfort,/images/food/chocolate-dessert.svg,4.67
+480,54,Vegan Falafel Pita,Wrap,Fast Food,125,Vegan,"chickpea falafel, hummus, pickled turnip, tahini, pita bread",healthy comfort,/images/food/burger-wrap.svg,3.33
+481,54,Fiery Nashville Chicken Wings,Starter,Fast Food,195,Non-Veg,crispy chicken wings tossed in cayenne garlic hot glaze,spicy,/images/food/chicken-grill.svg,4.0
+482,54,Chicken Shawarma Roll,Wrap,Fast Food,145,Non-Veg,"roasted spiced chicken strips, garlic toum, pickled veggies, pita",comfort spicy,/images/food/burger-wrap.svg,5.0
+483,54,Vegan Coconut Gelato,Dessert,Desserts & Sweets,100,Vegan,"organic coconut cream, vanilla bean, toasted coconut flakes",sweet,/images/food/chocolate-dessert.svg,4.0
+484,54,Eggnog Caramel Custard,Dessert,Desserts & Sweets,120,Non-Veg,"rich baked egg custard, caramelized sugar glaze, Madagascar vanilla",sweet comfort,/images/food/chocolate-dessert.svg,4.85
+485,54,Ragi Jaggery Ladoo,Dessert,Desserts & Sweets,60,Vegan,"roasted finger millet, organic jaggery, sesame, cardamom",sweet healthy,/images/food/gulab-jamun.svg,4.0
+486,54,Vegan Coconut Gelato,Dessert,Desserts & Sweets,120,Vegan,"organic coconut cream, vanilla bean, toasted coconut flakes",sweet,/images/food/chocolate-dessert.svg,4.5
+487,55,Mediterranean Greek Salad,Salad,Healthy & Salads,160,Veg,"cucumber, feta cheese, kalamata olives, cherry tomatoes, oregano",healthy,/images/food/salad-bowl.svg,3.0
+488,55,Mediterranean Greek Salad,Salad,Healthy & Salads,160,Veg,"cucumber, feta cheese, kalamata olives, cherry tomatoes, oregano",healthy,/images/food/salad-bowl.svg,3.78
+489,55,Kachumber Sprout Salad,Salad,Healthy & Salads,100,Vegan,"moong sprouts, cucumber, tomato, pomegranate, lemon, chaat masala",healthy spicy,/images/food/salad-bowl.svg,3.33
+490,55,Peri Peri Grilled Chicken Bowl,Bowl,Healthy & Salads,185,Non-Veg,"brown rice, peri peri chicken breast, roasted peppers, corn salsa",healthy spicy comfort,/images/food/salad-bowl.svg,4.32
+491,55,Lemon Herb Fish & Quinoa,Main Course,Healthy & Salads,230,Non-Veg,"pan-seared white fish, lemon garlic herbs, steamed quinoa, greens",healthy comfort,/images/food/salad-bowl.svg,2.0
+492,55,Rayalaseema Ragi Sangati,Main Course,South Indian,135,Vegan,"finger millet balls, spicy lentil curry, sesame oil, garlic",comfort healthy spicy,/images/food/biryani.jpg,4.36
+493,55,Chettinad Chicken Curry,Main Course,South Indian,210,Non-Veg,"chicken, roasted coconut, black pepper, fennel, star anise, curry leaves",spicy,/images/food/curry-naan.jpg,4.0
+494,55,Rayalaseema Ragi Sangati,Main Course,South Indian,145,Vegan,"finger millet balls, spicy lentil curry, sesame oil, garlic",comfort healthy spicy,/images/food/biryani.jpg,4.0
+495,55,Paneer Tikka Pizza,Pizza,Italian,180,Veg,"hand-tossed dough, mozzarella, spiced paneer, red onions, oregano",comfort spicy,/images/food/pizza.jpg,4.33
+496,56,Double Ka Meetha,Dessert,Desserts & Sweets,85,Veg,"fried bread pudding, saffron rabri, almonds, rose water",sweet comfort,/images/food/gulab-jamun.svg,4.5
+497,56,Belgian Dark Chocolate Brownie,Dessert,Desserts & Sweets,105,Veg,"dark cocoa, walnuts, butter, espresso chocolate ganache",sweet comfort,/images/food/chocolate-dessert.svg,4.25
+498,56,Mango Chia Pudding,Dessert,Desserts & Sweets,115,Vegan,"chia seeds, coconut milk, Alphonso mango puree, mint",sweet healthy,/images/food/curry-naan.jpg,4.67
+499,56,Eggnog Caramel Custard,Dessert,Desserts & Sweets,125,Non-Veg,"rich baked egg custard, caramelized sugar glaze, Madagascar vanilla",sweet comfort,/images/food/chocolate-dessert.svg,3.0
+500,56,Eggnog Caramel Custard,Dessert,Desserts & Sweets,120,Non-Veg,"rich baked egg custard, caramelized sugar glaze, Madagascar vanilla",sweet comfort,/images/food/chocolate-dessert.svg,4.2
+501,56,Paneer Butter Masala,Main Course,North Indian,205,Veg,"cottage cheese, tomato puree, butter, cream, kasuri methi",comfort,/images/food/curry-naan.jpg,4.0
+502,56,Hyderabadi Chicken Biryani,Biryani,North Indian,230,Non-Veg,"long grain basmati rice, marinated chicken, fried onions, mint, saffron",spicy comfort,/images/food/biryani.jpg,5.0
+503,56,Dal Tadka,Main Course,North Indian,135,Vegan,"yellow lentils, cumin, garlic, dried red chilli, turmeric, coriander",comfort healthy,/images/food/curry-naan.jpg,4.5
+504,56,Kulfi Falooda,Dessert,Desserts & Sweets,100,Veg,"cardamom kulfi, vermicelli, basil seeds, rose syrup",sweet,/images/food/gulab-jamun.svg,4.5
+505,57,Rava Dosa,Breakfast,South Indian,80,Veg,"semolina, rice flour, cumin, green chilli, onions, coriander",comfort,/images/food/dosa.svg,4.0
+506,57,Ghee Roast Dosa,Breakfast,South Indian,100,Veg,"crispy dosa batter, clarified butter, gun powder spice, chutney",comfort,/images/food/dosa.svg,4.0
+507,57,Pesarattu Upma,Breakfast,South Indian,85,Vegan,"green moong dal crepe, semolina upma, ginger, green chilli",healthy comfort spicy,/images/food/dosa.svg,4.33
+508,57,Gongura Mutton Biryani,Biryani,South Indian,335,Non-Veg,"basmati rice, tender mutton, sorrel leaves, saffron, whole spices",spicy,/images/food/biryani.jpg,3.0
+509,57,Chicken Ghee Roast,Starter,South Indian,195,Non-Veg,"succulent chicken, roasted red chillies, clarified butter, curry leaves",spicy comfort,/images/food/chicken-grill.svg,4.0
+510,57,Vegan Roasted Veggie Pizza,Pizza,Italian,230,Vegan,"thin crust, tomato basil sauce, zucchini, olives, bell peppers, cashew cheese",healthy comfort,/images/food/pizza.jpg,3.2
+511,57,Peri Peri Chicken Pasta,Pasta,Italian,230,Non-Veg,"penne pasta, fiery peri peri grilled chicken, garlic tomato cream",spicy comfort,/images/food/pasta.svg,4.01
+512,57,Penne Arrabbiata,Pasta,Italian,185,Vegan,"penne pasta, spicy garlic tomato chili sauce, parsley, olive oil",spicy comfort,/images/food/pasta.svg,4.0
+513,57,Chicken Shawarma Roll,Wrap,Fast Food,120,Non-Veg,"roasted spiced chicken strips, garlic toum, pickled veggies, pita",comfort spicy,/images/food/burger-wrap.svg,4.0
+514,58,Tandoori Paneer Tikka,Starter,North Indian,185,Veg,"chargrilled cottage cheese, yogurt marinade, bell peppers, chaat masala",spicy healthy,/images/food/curry-naan.jpg,3.5
+515,58,Shahi Tukda,Dessert,North Indian,95,Veg,"toasted brioche, saffron thickened milk, pistachios, cardamom",sweet comfort,/images/food/gulab-jamun.svg,5.0
+516,58,Rajma Chawal Bowl,Rice,North Indian,140,Vegan,"red kidney beans, tomato gravy, cumin steamed rice, onion rings",comfort healthy,/images/food/salad-bowl.svg,4.0
+517,58,Mutton Rogan Josh,Main Course,North Indian,295,Non-Veg,"slow-braised lamb, Kashmiri red chilli, fennel, ginger, yogurt",spicy,/images/food/curry-naan.jpg,3.0
+518,58,Egg Curry & Jeera Rice,Combo,North Indian,190,Non-Veg,boiled eggs simmered in spiced onion gravy with cumin basmati rice,comfort spicy,/images/food/biryani.jpg,4.0
+519,58,Hot and Sour Veg Soup,Soup,Chinese,110,Vegan,"tofu, shiitake mushrooms, bamboo shoots, white pepper, vinegar",healthy spicy,/images/food/chinese-wok.jpg,4.67
+520,58,Chilli Chicken Gravy,Main Course,Chinese,240,Non-Veg,"crispy chicken cubes, green chillies, soy garlic pepper sauce",spicy,/images/food/chinese-wok.jpg,5.0
+521,58,Hot and Sour Veg Soup,Soup,Chinese,90,Vegan,"tofu, shiitake mushrooms, bamboo shoots, white pepper, vinegar",healthy spicy,/images/food/chinese-wok.jpg,3.71
+522,58,Spiced Ginger Jaggery Cake,Dessert,Desserts & Sweets,100,Vegan,"whole wheat, fresh ginger spice, organic jaggery, cinnamon",sweet spicy,/images/food/chocolate-dessert.svg,4.0
+523,59,Tiramisu Cup,Dessert,Italian,125,Veg,"espresso soaked sponge, mascarpone cream, dark cocoa dusting",sweet comfort,/images/food/chocolate-dessert.svg,4.5
+524,59,Paneer Tikka Pizza,Pizza,Italian,190,Veg,"hand-tossed dough, mozzarella, spiced paneer, red onions, oregano",comfort spicy,/images/food/pizza.jpg,4.0
+525,59,Penne Arrabbiata,Pasta,Italian,185,Vegan,"penne pasta, spicy garlic tomato chili sauce, parsley, olive oil",spicy comfort,/images/food/pasta.svg,4.0
+526,59,Grilled Chicken Herb Pizza,Pizza,Italian,240,Non-Veg,"stone-baked crust, herb roasted chicken, caramelized onions, olives",comfort healthy,/images/food/pizza.jpg,3.71
+527,59,Chicken Pepperoni Pizza,Pizza,Italian,205,Non-Veg,"crispy crust, mozzarella, smoked chicken pepperoni, chili flakes",spicy comfort,/images/food/pizza.jpg,3.0
+528,59,Choco Hazelnut Shake,Beverage,Fast Food,120,Veg,"chilled cocoa milkshake, roasted hazelnut, whipped cream",sweet comfort,/images/food/chocolate-dessert.svg,4.67
+529,59,Chicken Shawarma Roll,Wrap,Fast Food,140,Non-Veg,"roasted spiced chicken strips, garlic toum, pickled veggies, pita",comfort spicy,/images/food/burger-wrap.svg,5.0
+530,59,Loaded Peri Peri Fries,Sides,Fast Food,100,Vegan,"crispy potato fries, african peri peri spice, herbs",spicy,/images/food/burger-wrap.svg,3.0
+531,59,Eggnog Caramel Custard,Dessert,Desserts & Sweets,115,Non-Veg,"rich baked egg custard, caramelized sugar glaze, Madagascar vanilla",sweet comfort,/images/food/chocolate-dessert.svg,2.0
+532,60,Chilli Paneer Dry,Starter,Chinese,180,Veg,"crispy cottage cheese, green chillies, soy sauce, capsicum",spicy,/images/food/chinese-wok.jpg,5.0
+533,60,Chilli Paneer Dry,Starter,Chinese,160,Veg,"crispy cottage cheese, green chillies, soy sauce, capsicum",spicy,/images/food/chinese-wok.jpg,4.6
+534,60,Veg Hakka Noodles,Noodles,Chinese,150,Vegan,"wok-tossed noodles, cabbage, carrots, soy sauce, spring onions",comfort,/images/food/chinese-wok.jpg,4.0
+535,60,Chicken Manchurian Noodles,Noodles,Chinese,215,Non-Veg,"noodles, tender chicken dumplings, garlic soy chili sauce",spicy comfort,/images/food/chinese-wok.jpg,4.0
+536,60,Schezwan Chicken Fried Rice,Rice,Chinese,160,Non-Veg,"wok-fried rice, diced chicken, egg, fiery schezwan chilli sauce",spicy comfort,/images/food/chinese-wok.jpg,4.5
+537,60,Quinoa Chickpea Power Bowl,Salad,Healthy & Salads,180,Vegan,"tri-color quinoa, roasted chickpeas, avocado, lemon tahini dressing",healthy,/images/food/salad-bowl.svg,4.29
+538,60,High-Protein Chicken Salad,Salad,Healthy & Salads,235,Non-Veg,"herb grilled chicken, baby spinach, boiled egg, olive oil vinaigrette",healthy,/images/food/salad-bowl.svg,1.5
+539,60,Quinoa Chickpea Power Bowl,Salad,Healthy & Salads,195,Vegan,"tri-color quinoa, roasted chickpeas, avocado, lemon tahini dressing",healthy,/images/food/salad-bowl.svg,3.6
+540,60,Warm Gulab Jamun,Dessert,Desserts & Sweets,65,Veg,"milk solids dumplings, cardamom rose sugar syrup, pistachios",sweet comfort,/images/food/gulab-jamun.svg,4.4
+541,61,Spicy Paneer Wrap,Wrap,Fast Food,100,Veg,"tortilla wrap, grilled paneer, chipotle mayo, shredded cabbage",spicy comfort,/images/food/burger-wrap.svg,3.0
+542,61,Cheese Corn Sandwich,Sandwich,Fast Food,95,Veg,"sweet corn, melted mozzarella, oregano, grilled bread",comfort,/images/food/burger-wrap.svg,5.0
+543,61,Loaded Peri Peri Fries,Sides,Fast Food,90,Vegan,"crispy potato fries, african peri peri spice, herbs",spicy,/images/food/burger-wrap.svg,2.5
+544,61,Crispy Chicken Burger,Burger,Fast Food,150,Non-Veg,"fried spiced chicken fillet, coleslaw, pickles, brioche bun",comfort spicy,/images/food/burger-wrap.svg,4.33
+545,61,Fiery Nashville Chicken Wings,Starter,Fast Food,185,Non-Veg,crispy chicken wings tossed in cayenne garlic hot glaze,spicy,/images/food/chicken-grill.svg,4.67
+546,61,Double Ka Meetha,Dessert,Desserts & Sweets,75,Veg,"fried bread pudding, saffron rabri, almonds, rose water",sweet comfort,/images/food/gulab-jamun.svg,4.5
+547,61,Eggnog Caramel Custard,Dessert,Desserts & Sweets,120,Non-Veg,"rich baked egg custard, caramelized sugar glaze, Madagascar vanilla",sweet comfort,/images/food/chocolate-dessert.svg,4.68
+548,61,Vegan Coconut Gelato,Dessert,Desserts & Sweets,125,Vegan,"organic coconut cream, vanilla bean, toasted coconut flakes",sweet,/images/food/chocolate-dessert.svg,3.8
+549,61,Rajma Chawal Bowl,Rice,North Indian,135,Vegan,"red kidney beans, tomato gravy, cumin steamed rice, onion rings",comfort healthy,/images/food/salad-bowl.svg,3.0
+550,62,Mediterranean Greek Salad,Salad,Healthy & Salads,150,Veg,"cucumber, feta cheese, kalamata olives, cherry tomatoes, oregano",healthy,/images/food/salad-bowl.svg,4.42
+551,62,Mediterranean Greek Salad,Salad,Healthy & Salads,170,Veg,"cucumber, feta cheese, kalamata olives, cherry tomatoes, oregano",healthy,/images/food/salad-bowl.svg,2.4
+552,62,Millet Khichdi Bowl,Bowl,Healthy & Salads,130,Vegan,"foxtail millet, moong dal, carrots, cumin, ginger, turmeric",healthy comfort,/images/food/biryani.jpg,4.2
+553,62,Lemon Herb Fish & Quinoa,Main Course,Healthy & Salads,240,Non-Veg,"pan-seared white fish, lemon garlic herbs, steamed quinoa, greens",healthy comfort,/images/food/salad-bowl.svg,4.08
+554,62,High-Protein Chicken Salad,Salad,Healthy & Salads,215,Non-Veg,"herb grilled chicken, baby spinach, boiled egg, olive oil vinaigrette",healthy,/images/food/salad-bowl.svg,4.0
+555,62,Egg Dosa,Breakfast,South Indian,95,Non-Veg,"crispy dosa topped with spiced beaten egg, black pepper, onions",comfort,/images/food/dosa.svg,5.0
+556,62,Gongura Mutton Biryani,Biryani,South Indian,305,Non-Veg,"basmati rice, tender mutton, sorrel leaves, saffron, whole spices",spicy,/images/food/biryani.jpg,4.0
+557,62,Andhra Karam Dosa,Breakfast,South Indian,90,Vegan,"crispy rice dosa, fiery red chilli garlic karam chutney, onions",spicy comfort,/images/food/dosa.svg,4.44
+558,62,Mango Chia Pudding,Dessert,Desserts & Sweets,95,Vegan,"chia seeds, coconut milk, Alphonso mango puree, mint",sweet healthy,/images/food/curry-naan.jpg,4.44
+559,63,Rasmalai Duo,Dessert,Desserts & Sweets,110,Veg,"soft cottage cheese patties, chilled saffron milk, pistachios",sweet comfort,/images/food/gulab-jamun.svg,4.57
+560,63,Kulfi Falooda,Dessert,Desserts & Sweets,100,Veg,"cardamom kulfi, vermicelli, basil seeds, rose syrup",sweet,/images/food/gulab-jamun.svg,4.5
+561,63,Spiced Ginger Jaggery Cake,Dessert,Desserts & Sweets,110,Vegan,"whole wheat, fresh ginger spice, organic jaggery, cinnamon",sweet spicy,/images/food/chocolate-dessert.svg,3.5
+562,63,Eggnog Caramel Custard,Dessert,Desserts & Sweets,100,Non-Veg,"rich baked egg custard, caramelized sugar glaze, Madagascar vanilla",sweet comfort,/images/food/chocolate-dessert.svg,4.0
+563,63,Eggnog Caramel Custard,Dessert,Desserts & Sweets,120,Non-Veg,"rich baked egg custard, caramelized sugar glaze, Madagascar vanilla",sweet comfort,/images/food/chocolate-dessert.svg,4.77
+564,63,Hyderabadi Chicken Biryani,Biryani,North Indian,210,Non-Veg,"long grain basmati rice, marinated chicken, fried onions, mint, saffron",spicy comfort,/images/food/biryani.jpg,3.0
+565,63,Mutton Rogan Josh,Main Course,North Indian,240,Non-Veg,"slow-braised lamb, Kashmiri red chilli, fennel, ginger, yogurt",spicy,/images/food/curry-naan.jpg,3.85
+566,63,Kadai Mushroom,Main Course,North Indian,145,Vegan,"button mushrooms, capsicum, crushed coriander, tomato onion masala",spicy,/images/food/curry-naan.jpg,4.0
+567,63,Chilli Paneer Dry,Starter,Chinese,145,Veg,"crispy cottage cheese, green chillies, soy sauce, capsicum",spicy,/images/food/chinese-wok.jpg,5.0
+568,64,Rava Dosa,Breakfast,South Indian,80,Veg,"semolina, rice flour, cumin, green chilli, onions, coriander",comfort,/images/food/dosa.svg,4.67
+569,64,Ghee Roast Dosa,Breakfast,South Indian,90,Veg,"crispy dosa batter, clarified butter, gun powder spice, chutney",comfort,/images/food/dosa.svg,3.67
+570,64,Idli Vada Combo,Breakfast,South Indian,50,Vegan,"steamed rice cakes, lentil fritters, coconut chutney, sambar",comfort healthy,/images/food/idli-vada.svg,4.44
+571,64,Egg Dosa,Breakfast,South Indian,110,Non-Veg,"crispy dosa topped with spiced beaten egg, black pepper, onions",comfort,/images/food/dosa.svg,5.0
+572,64,Chettinad Chicken Curry,Main Course,South Indian,210,Non-Veg,"chicken, roasted coconut, black pepper, fennel, star anise, curry leaves",spicy,/images/food/curry-naan.jpg,3.72
+573,64,Grilled Chicken Herb Pizza,Pizza,Italian,220,Non-Veg,"stone-baked crust, herb roasted chicken, caramelized onions, olives",comfort healthy,/images/food/pizza.jpg,4.89
+574,64,Chicken Pepperoni Pizza,Pizza,Italian,230,Non-Veg,"crispy crust, mozzarella, smoked chicken pepperoni, chili flakes",spicy comfort,/images/food/pizza.jpg,2.0
+575,64,Vegan Roasted Veggie Pizza,Pizza,Italian,210,Vegan,"thin crust, tomato basil sauce, zucchini, olives, bell peppers, cashew cheese",healthy comfort,/images/food/pizza.jpg,3.67
+576,64,Vegan Coconut Gelato,Dessert,Desserts & Sweets,100,Vegan,"organic coconut cream, vanilla bean, toasted coconut flakes",sweet,/images/food/chocolate-dessert.svg,4.22
+577,65,Paneer Butter Masala,Main Course,North Indian,205,Veg,"cottage cheese, tomato puree, butter, cream, kasuri methi",comfort,/images/food/curry-naan.jpg,3.8
+578,65,Chole Bhature,Main Course,North Indian,125,Veg,"spiced chickpeas, puffed fried bread, pickled onions, amchur",comfort spicy,/images/food/curry-naan.jpg,5.0
+579,65,Veg Dum Biryani,Biryani,North Indian,170,Vegan,"basmati rice, mixed vegetables, mint, saffron, whole garam masala",spicy comfort,/images/food/biryani.jpg,3.5
+580,65,Butter Chicken,Main Course,North Indian,230,Non-Veg,"tandoori chicken, velvety tomato makhani gravy, butter, fenugreek",comfort,/images/food/curry-naan.jpg,4.03
+581,65,Hyderabadi Chicken Biryani,Biryani,North Indian,220,Non-Veg,"long grain basmati rice, marinated chicken, fried onions, mint, saffron",spicy comfort,/images/food/biryani.jpg,3.76
+582,65,Schezwan Chicken Fried Rice,Rice,Chinese,180,Non-Veg,"wok-fried rice, diced chicken, egg, fiery schezwan chilli sauce",spicy comfort,/images/food/chinese-wok.jpg,4.5
+583,65,Schezwan Chicken Fried Rice,Rice,Chinese,220,Non-Veg,"wok-fried rice, diced chicken, egg, fiery schezwan chilli sauce",spicy comfort,/images/food/chinese-wok.jpg,5.0
+584,65,Veg Hakka Noodles,Noodles,Chinese,150,Vegan,"wok-tossed noodles, cabbage, carrots, soy sauce, spring onions",comfort,/images/food/chinese-wok.jpg,4.33
+585,65,High-Protein Chicken Salad,Salad,Healthy & Salads,175,Non-Veg,"herb grilled chicken, baby spinach, boiled egg, olive oil vinaigrette",healthy,/images/food/salad-bowl.svg,4.7
+586,66,Margherita Pizza,Pizza,Italian,155,Veg,"san marzano tomato sauce, fresh mozzarella, sweet basil, olive oil",comfort,/images/food/pizza.jpg,3.25
+587,66,Creamy Alfredo Pasta,Pasta,Italian,195,Veg,"fettuccine, parmesan cream sauce, garlic, broccoli, black pepper",comfort,/images/food/pasta.svg,5.0
+588,66,Vegan Roasted Veggie Pizza,Pizza,Italian,170,Vegan,"thin crust, tomato basil sauce, zucchini, olives, bell peppers, cashew cheese",healthy comfort,/images/food/pizza.jpg,2.5
+589,66,Classic Chicken Lasagna,Main Course,Italian,290,Non-Veg,"layered pasta sheets, minced chicken ragu, bechamel, mozzarella",comfort,/images/food/pasta.svg,4.75
+590,66,Grilled Chicken Herb Pizza,Pizza,Italian,195,Non-Veg,"stone-baked crust, herb roasted chicken, caramelized onions, olives",comfort healthy,/images/food/pizza.jpg,3.0
+591,66,Fiery Nashville Chicken Wings,Starter,Fast Food,195,Non-Veg,crispy chicken wings tossed in cayenne garlic hot glaze,spicy,/images/food/chicken-grill.svg,5.0
+592,66,Fiery Nashville Chicken Wings,Starter,Fast Food,225,Non-Veg,crispy chicken wings tossed in cayenne garlic hot glaze,spicy,/images/food/chicken-grill.svg,4.36
+593,66,Vegan Falafel Pita,Wrap,Fast Food,135,Vegan,"chickpea falafel, hummus, pickled turnip, tahini, pita bread",healthy comfort,/images/food/burger-wrap.svg,3.75
+594,66,Kulfi Falooda,Dessert,Desserts & Sweets,120,Veg,"cardamom kulfi, vermicelli, basil seeds, rose syrup",sweet,/images/food/gulab-jamun.svg,4.75
+595,67,Chilli Paneer Dry,Starter,Chinese,160,Veg,"crispy cottage cheese, green chillies, soy sauce, capsicum",spicy,/images/food/chinese-wok.jpg,4.25
+596,67,Chilli Paneer Dry,Starter,Chinese,145,Veg,"crispy cottage cheese, green chillies, soy sauce, capsicum",spicy,/images/food/chinese-wok.jpg,4.0
+597,67,Gobi Manchurian,Starter,Chinese,155,Vegan,"crispy cauliflower florets, ginger garlic soy glaze, scallions",spicy comfort,/images/food/chinese-wok.jpg,3.25
+598,67,Chicken Clear Noodle Soup,Soup,Chinese,140,Non-Veg,"slow-simmered chicken broth, soft noodles, bok choy, ginger",comfort healthy,/images/food/chinese-wok.jpg,5.0
+599,67,Chicken Manchurian Noodles,Noodles,Chinese,155,Non-Veg,"noodles, tender chicken dumplings, garlic soy chili sauce",spicy comfort,/images/food/chinese-wok.jpg,5.0
+600,67,Lemon Herb Fish & Quinoa,Main Course,Healthy & Salads,240,Non-Veg,"pan-seared white fish, lemon garlic herbs, steamed quinoa, greens",healthy comfort,/images/food/salad-bowl.svg,4.32
+601,67,Peri Peri Grilled Chicken Bowl,Bowl,Healthy & Salads,245,Non-Veg,"brown rice, peri peri chicken breast, roasted peppers, corn salsa",healthy spicy comfort,/images/food/salad-bowl.svg,4.0
+602,67,Kachumber Sprout Salad,Salad,Healthy & Salads,70,Vegan,"moong sprouts, cucumber, tomato, pomegranate, lemon, chaat masala",healthy spicy,/images/food/salad-bowl.svg,4.5
+603,67,Idli Vada Combo,Breakfast,South Indian,70,Vegan,"steamed rice cakes, lentil fritters, coconut chutney, sambar",comfort healthy,/images/food/idli-vada.svg,4.75
+604,68,Classic Veg Burger,Burger,Fast Food,85,Veg,"crispy vegetable patty, lettuce, tomato, cheddar, sesame bun",comfort,/images/food/burger-wrap.svg,4.25
+605,68,Spicy Paneer Wrap,Wrap,Fast Food,120,Veg,"tortilla wrap, grilled paneer, chipotle mayo, shredded cabbage",spicy comfort,/images/food/burger-wrap.svg,4.5
+606,68,Vegan Falafel Pita,Wrap,Fast Food,150,Vegan,"chickpea falafel, hummus, pickled turnip, tahini, pita bread",healthy comfort,/images/food/burger-wrap.svg,3.25
+607,68,Grilled Chicken Club Sandwich,Sandwich,Fast Food,170,Non-Veg,"toasted bread, grilled chicken breast, egg, lettuce, mustard",comfort healthy,/images/food/burger-wrap.svg,4.17
+608,68,Crispy Chicken Burger,Burger,Fast Food,145,Non-Veg,"fried spiced chicken fillet, coleslaw, pickles, brioche bun",comfort spicy,/images/food/burger-wrap.svg,3.0
+609,68,Spiced Ginger Jaggery Cake,Dessert,Desserts & Sweets,80,Vegan,"whole wheat, fresh ginger spice, organic jaggery, cinnamon",sweet spicy,/images/food/chocolate-dessert.svg,3.25
+610,68,Eggnog Caramel Custard,Dessert,Desserts & Sweets,140,Non-Veg,"rich baked egg custard, caramelized sugar glaze, Madagascar vanilla",sweet comfort,/images/food/chocolate-dessert.svg,3.0
+611,68,Mango Chia Pudding,Dessert,Desserts & Sweets,110,Vegan,"chia seeds, coconut milk, Alphonso mango puree, mint",sweet healthy,/images/food/curry-naan.jpg,3.86
+612,68,Spiced Ginger Jaggery Cake,Dessert,Desserts & Sweets,80,Vegan,"whole wheat, fresh ginger spice, organic jaggery, cinnamon",sweet spicy,/images/food/chocolate-dessert.svg,4.57
+613,69,Mediterranean Greek Salad,Salad,Healthy & Salads,170,Veg,"cucumber, feta cheese, kalamata olives, cherry tomatoes, oregano",healthy,/images/food/salad-bowl.svg,3.0
+614,69,Mediterranean Greek Salad,Salad,Healthy & Salads,170,Veg,"cucumber, feta cheese, kalamata olives, cherry tomatoes, oregano",healthy,/images/food/salad-bowl.svg,2.5
+615,69,Grilled Tofu Buddha Bowl,Bowl,Healthy & Salads,155,Vegan,"brown rice, sesame tofu, edamame, steamed broccoli, miso dressing",healthy comfort,/images/food/salad-bowl.svg,4.0
+616,69,High-Protein Chicken Salad,Salad,Healthy & Salads,215,Non-Veg,"herb grilled chicken, baby spinach, boiled egg, olive oil vinaigrette",healthy,/images/food/salad-bowl.svg,4.26
+617,69,Peri Peri Grilled Chicken Bowl,Bowl,Healthy & Salads,215,Non-Veg,"brown rice, peri peri chicken breast, roasted peppers, corn salsa",healthy spicy comfort,/images/food/salad-bowl.svg,1.0
+618,69,Pesarattu Upma,Breakfast,South Indian,85,Vegan,"green moong dal crepe, semolina upma, ginger, green chilli",healthy comfort spicy,/images/food/dosa.svg,4.57
+619,69,Egg Dosa,Breakfast,South Indian,90,Non-Veg,"crispy dosa topped with spiced beaten egg, black pepper, onions",comfort,/images/food/dosa.svg,4.15
+620,69,Pesarattu Upma,Breakfast,South Indian,85,Vegan,"green moong dal crepe, semolina upma, ginger, green chilli",healthy comfort spicy,/images/food/dosa.svg,3.88
+621,69,Penne Arrabbiata,Pasta,Italian,165,Vegan,"penne pasta, spicy garlic tomato chili sauce, parsley, olive oil",spicy comfort,/images/food/pasta.svg,3.5
+622,70,Warm Gulab Jamun,Dessert,Desserts & Sweets,85,Veg,"milk solids dumplings, cardamom rose sugar syrup, pistachios",sweet comfort,/images/food/gulab-jamun.svg,4.56
+623,70,Double Ka Meetha,Dessert,Desserts & Sweets,90,Veg,"fried bread pudding, saffron rabri, almonds, rose water",sweet comfort,/images/food/gulab-jamun.svg,4.0
+624,70,Ragi Jaggery Ladoo,Dessert,Desserts & Sweets,75,Vegan,"roasted finger millet, organic jaggery, sesame, cardamom",sweet healthy,/images/food/gulab-jamun.svg,4.44
+625,70,Eggnog Caramel Custard,Dessert,Desserts & Sweets,140,Non-Veg,"rich baked egg custard, caramelized sugar glaze, Madagascar vanilla",sweet comfort,/images/food/chocolate-dessert.svg,2.0
+626,70,Eggnog Caramel Custard,Dessert,Desserts & Sweets,125,Non-Veg,"rich baked egg custard, caramelized sugar glaze, Madagascar vanilla",sweet comfort,/images/food/chocolate-dessert.svg,4.78
+627,70,Paneer Butter Masala,Main Course,North Indian,190,Veg,"cottage cheese, tomato puree, butter, cream, kasuri methi",comfort,/images/food/curry-naan.jpg,4.0
+628,70,Butter Chicken,Main Course,North Indian,240,Non-Veg,"tandoori chicken, velvety tomato makhani gravy, butter, fenugreek",comfort,/images/food/curry-naan.jpg,4.0
+629,70,Rajma Chawal Bowl,Rice,North Indian,155,Vegan,"red kidney beans, tomato gravy, cumin steamed rice, onion rings",comfort healthy,/images/food/salad-bowl.svg,3.2
+630,70,Warm Gulab Jamun,Dessert,Desserts & Sweets,75,Veg,"milk solids dumplings, cardamom rose sugar syrup, pistachios",sweet comfort,/images/food/gulab-jamun.svg,4.67
+631,71,Rava Dosa,Breakfast,South Indian,85,Veg,"semolina, rice flour, cumin, green chilli, onions, coriander",comfort,/images/food/dosa.svg,4.0
+632,71,Ghee Roast Dosa,Breakfast,South Indian,90,Veg,"crispy dosa batter, clarified butter, gun powder spice, chutney",comfort,/images/food/dosa.svg,4.67
+633,71,Rayalaseema Ragi Sangati,Main Course,South Indian,120,Vegan,"finger millet balls, spicy lentil curry, sesame oil, garlic",comfort healthy spicy,/images/food/biryani.jpg,4.5
+634,71,Natu Kodi Pulusu & Ragi Sangati,Main Course,South Indian,250,Non-Veg,"country chicken, red chillies, coriander seeds, tamarind, millet",spicy comfort,/images/food/biryani.jpg,5.0
+635,71,Gongura Mutton Biryani,Biryani,South Indian,305,Non-Veg,"basmati rice, tender mutton, sorrel leaves, saffron, whole spices",spicy,/images/food/biryani.jpg,5.0
+636,71,Pesto Fusilli Bowl,Pasta,Italian,200,Veg,"fusilli, basil pine nut pesto, cherry tomatoes, olive oil",healthy,/images/food/pasta.svg,3.5
+637,71,Grilled Chicken Herb Pizza,Pizza,Italian,240,Non-Veg,"stone-baked crust, herb roasted chicken, caramelized onions, olives",comfort healthy,/images/food/pizza.jpg,4.17
+638,71,Penne Arrabbiata,Pasta,Italian,200,Vegan,"penne pasta, spicy garlic tomato chili sauce, parsley, olive oil",spicy comfort,/images/food/pasta.svg,3.0
+639,71,Spicy Paneer Wrap,Wrap,Fast Food,140,Veg,"tortilla wrap, grilled paneer, chipotle mayo, shredded cabbage",spicy comfort,/images/food/burger-wrap.svg,4.33
+640,72,Palak Paneer,Main Course,North Indian,185,Veg,"spinach puree, cottage cheese cubes, garlic, cumin, ginger",healthy comfort,/images/food/curry-naan.jpg,3.75
+641,72,Tandoori Paneer Tikka,Starter,North Indian,185,Veg,"chargrilled cottage cheese, yogurt marinade, bell peppers, chaat masala",spicy healthy,/images/food/curry-naan.jpg,3.75
+642,72,Dal Tadka,Main Course,North Indian,110,Vegan,"yellow lentils, cumin, garlic, dried red chilli, turmeric, coriander",comfort healthy,/images/food/curry-naan.jpg,3.5
+643,72,Chicken Tikka Masala,Main Course,North Indian,250,Non-Veg,"chargrilled chicken tikka, spiced onion tomato masala, cream",spicy comfort,/images/food/curry-naan.jpg,4.82
+644,72,Mutton Rogan Josh,Main Course,North Indian,280,Non-Veg,"slow-braised lamb, Kashmiri red chilli, fennel, ginger, yogurt",spicy,/images/food/curry-naan.jpg,2.0
+645,72,Gobi Manchurian,Starter,Chinese,130,Vegan,"crispy cauliflower florets, ginger garlic soy glaze, scallions",spicy comfort,/images/food/chinese-wok.jpg,3.0
+646,72,Chicken Manchurian Noodles,Noodles,Chinese,195,Non-Veg,"noodles, tender chicken dumplings, garlic soy chili sauce",spicy comfort,/images/food/chinese-wok.jpg,5.0
+647,72,Gobi Manchurian,Starter,Chinese,130,Vegan,"crispy cauliflower florets, ginger garlic soy glaze, scallions",spicy comfort,/images/food/chinese-wok.jpg,4.0
+648,72,Mango Chia Pudding,Dessert,Desserts & Sweets,110,Vegan,"chia seeds, coconut milk, Alphonso mango puree, mint",sweet healthy,/images/food/curry-naan.jpg,4.67
+649,73,Pesto Fusilli Bowl,Pasta,Italian,210,Veg,"fusilli, basil pine nut pesto, cherry tomatoes, olive oil",healthy,/images/food/pasta.svg,3.33
+650,73,Tiramisu Cup,Dessert,Italian,130,Veg,"espresso soaked sponge, mascarpone cream, dark cocoa dusting",sweet comfort,/images/food/chocolate-dessert.svg,4.0
+651,73,Penne Arrabbiata,Pasta,Italian,175,Vegan,"penne pasta, spicy garlic tomato chili sauce, parsley, olive oil",spicy comfort,/images/food/pasta.svg,3.5
+652,73,Peri Peri Chicken Pasta,Pasta,Italian,255,Non-Veg,"penne pasta, fiery peri peri grilled chicken, garlic tomato cream",spicy comfort,/images/food/pasta.svg,2.0
+653,73,Classic Chicken Lasagna,Main Course,Italian,250,Non-Veg,"layered pasta sheets, minced chicken ragu, bechamel, mozzarella",comfort,/images/food/pasta.svg,3.99
+654,73,Loaded Peri Peri Fries,Sides,Fast Food,110,Vegan,"crispy potato fries, african peri peri spice, herbs",spicy,/images/food/burger-wrap.svg,3.43
+655,73,Crispy Chicken Burger,Burger,Fast Food,125,Non-Veg,"fried spiced chicken fillet, coleslaw, pickles, brioche bun",comfort spicy,/images/food/burger-wrap.svg,5.0
+656,73,Loaded Peri Peri Fries,Sides,Fast Food,110,Vegan,"crispy potato fries, african peri peri spice, herbs",spicy,/images/food/burger-wrap.svg,2.86
+657,73,Belgian Dark Chocolate Brownie,Dessert,Desserts & Sweets,120,Veg,"dark cocoa, walnuts, butter, espresso chocolate ganache",sweet comfort,/images/food/chocolate-dessert.svg,4.03
+658,74,Chilli Paneer Dry,Starter,Chinese,145,Veg,"crispy cottage cheese, green chillies, soy sauce, capsicum",spicy,/images/food/chinese-wok.jpg,3.8
+659,74,Chilli Paneer Dry,Starter,Chinese,160,Veg,"crispy cottage cheese, green chillies, soy sauce, capsicum",spicy,/images/food/chinese-wok.jpg,3.67
+660,74,Crispy Honey Chilli Potato,Starter,Chinese,145,Vegan,"fried potato fingers, sesame seeds, sweet chili garlic glaze",sweet spicy,/images/food/chinese-wok.jpg,3.8
+661,74,Chilli Chicken Gravy,Main Course,Chinese,220,Non-Veg,"crispy chicken cubes, green chillies, soy garlic pepper sauce",spicy,/images/food/chinese-wok.jpg,4.6
+662,74,Chicken Clear Noodle Soup,Soup,Chinese,165,Non-Veg,"slow-simmered chicken broth, soft noodles, bok choy, ginger",comfort healthy,/images/food/chinese-wok.jpg,4.0
+663,74,Grilled Tofu Buddha Bowl,Bowl,Healthy & Salads,175,Vegan,"brown rice, sesame tofu, edamame, steamed broccoli, miso dressing",healthy comfort,/images/food/salad-bowl.svg,4.0
+664,74,Lemon Herb Fish & Quinoa,Main Course,Healthy & Salads,250,Non-Veg,"pan-seared white fish, lemon garlic herbs, steamed quinoa, greens",healthy comfort,/images/food/salad-bowl.svg,4.28
+665,74,Millet Khichdi Bowl,Bowl,Healthy & Salads,135,Vegan,"foxtail millet, moong dal, carrots, cumin, ginger, turmeric",healthy comfort,/images/food/biryani.jpg,4.0
+666,74,Vegan Coconut Gelato,Dessert,Desserts & Sweets,125,Vegan,"organic coconut cream, vanilla bean, toasted coconut flakes",sweet,/images/food/chocolate-dessert.svg,3.5
+667,75,Choco Hazelnut Shake,Beverage,Fast Food,100,Veg,"chilled cocoa milkshake, roasted hazelnut, whipped cream",sweet comfort,/images/food/chocolate-dessert.svg,4.5
+668,75,Classic Veg Burger,Burger,Fast Food,85,Veg,"crispy vegetable patty, lettuce, tomato, cheddar, sesame bun",comfort,/images/food/burger-wrap.svg,4.0
+669,75,Loaded Peri Peri Fries,Sides,Fast Food,95,Vegan,"crispy potato fries, african peri peri spice, herbs",spicy,/images/food/burger-wrap.svg,3.5
+670,75,Chicken Shawarma Roll,Wrap,Fast Food,135,Non-Veg,"roasted spiced chicken strips, garlic toum, pickled veggies, pita",comfort spicy,/images/food/burger-wrap.svg,4.33
+671,75,Grilled Chicken Club Sandwich,Sandwich,Fast Food,170,Non-Veg,"toasted bread, grilled chicken breast, egg, lettuce, mustard",comfort healthy,/images/food/burger-wrap.svg,3.5
+672,75,Rasmalai Duo,Dessert,Desserts & Sweets,100,Veg,"soft cottage cheese patties, chilled saffron milk, pistachios",sweet comfort,/images/food/gulab-jamun.svg,4.33
+673,75,Eggnog Caramel Custard,Dessert,Desserts & Sweets,120,Non-Veg,"rich baked egg custard, caramelized sugar glaze, Madagascar vanilla",sweet comfort,/images/food/chocolate-dessert.svg,4.78
+674,75,Spiced Ginger Jaggery Cake,Dessert,Desserts & Sweets,110,Vegan,"whole wheat, fresh ginger spice, organic jaggery, cinnamon",sweet spicy,/images/food/chocolate-dessert.svg,3.75
+675,75,Rajma Chawal Bowl,Rice,North Indian,135,Vegan,"red kidney beans, tomato gravy, cumin steamed rice, onion rings",comfort healthy,/images/food/salad-bowl.svg,3.83
+676,76,Mediterranean Greek Salad,Salad,Healthy & Salads,170,Veg,"cucumber, feta cheese, kalamata olives, cherry tomatoes, oregano",healthy,/images/food/salad-bowl.svg,3.0
+677,76,Mediterranean Greek Salad,Salad,Healthy & Salads,185,Veg,"cucumber, feta cheese, kalamata olives, cherry tomatoes, oregano",healthy,/images/food/salad-bowl.svg,3.0
+678,76,Oats Berry Smoothie Bowl,Breakfast,Healthy & Salads,165,Vegan,"rolled oats, almond milk, blueberries, chia seeds, banana",healthy sweet,/images/food/salad-bowl.svg,3.57
+679,76,Peri Peri Grilled Chicken Bowl,Bowl,Healthy & Salads,215,Non-Veg,"brown rice, peri peri chicken breast, roasted peppers, corn salsa",healthy spicy comfort,/images/food/salad-bowl.svg,4.07
+680,76,Lemon Herb Fish & Quinoa,Main Course,Healthy & Salads,250,Non-Veg,"pan-seared white fish, lemon garlic herbs, steamed quinoa, greens",healthy comfort,/images/food/salad-bowl.svg,4.36
+681,76,Gongura Mutton Biryani,Biryani,South Indian,335,Non-Veg,"basmati rice, tender mutton, sorrel leaves, saffron, whole spices",spicy,/images/food/biryani.jpg,3.82
+682,76,Natu Kodi Pulusu & Ragi Sangati,Main Course,South Indian,250,Non-Veg,"country chicken, red chillies, coriander seeds, tamarind, millet",spicy comfort,/images/food/biryani.jpg,4.71
+683,76,Idli Vada Combo,Breakfast,South Indian,60,Vegan,"steamed rice cakes, lentil fritters, coconut chutney, sambar",comfort healthy,/images/food/idli-vada.svg,4.5
+684,76,Kulfi Falooda,Dessert,Desserts & Sweets,120,Veg,"cardamom kulfi, vermicelli, basil seeds, rose syrup",sweet,/images/food/gulab-jamun.svg,3.0
+685,77,Belgian Dark Chocolate Brownie,Dessert,Desserts & Sweets,125,Veg,"dark cocoa, walnuts, butter, espresso chocolate ganache",sweet comfort,/images/food/chocolate-dessert.svg,4.67
+686,77,Rasmalai Duo,Dessert,Desserts & Sweets,105,Veg,"soft cottage cheese patties, chilled saffron milk, pistachios",sweet comfort,/images/food/gulab-jamun.svg,4.0
+687,77,Vegan Coconut Gelato,Dessert,Desserts & Sweets,120,Vegan,"organic coconut cream, vanilla bean, toasted coconut flakes",sweet,/images/food/chocolate-dessert.svg,5.0
+688,77,Eggnog Caramel Custard,Dessert,Desserts & Sweets,115,Non-Veg,"rich baked egg custard, caramelized sugar glaze, Madagascar vanilla",sweet comfort,/images/food/chocolate-dessert.svg,2.0
+689,77,Eggnog Caramel Custard,Dessert,Desserts & Sweets,100,Non-Veg,"rich baked egg custard, caramelized sugar glaze, Madagascar vanilla",sweet comfort,/images/food/chocolate-dessert.svg,4.4
+690,77,Hyderabadi Chicken Biryani,Biryani,North Indian,210,Non-Veg,"long grain basmati rice, marinated chicken, fried onions, mint, saffron",spicy comfort,/images/food/biryani.jpg,5.0
+691,77,Chicken Tikka Masala,Main Course,North Indian,240,Non-Veg,"chargrilled chicken tikka, spiced onion tomato masala, cream",spicy comfort,/images/food/curry-naan.jpg,3.5
+692,77,Veg Dum Biryani,Biryani,North Indian,135,Vegan,"basmati rice, mixed vegetables, mint, saffron, whole garam masala",spicy comfort,/images/food/biryani.jpg,3.8
+693,77,Chicken Clear Noodle Soup,Soup,Chinese,165,Non-Veg,"slow-simmered chicken broth, soft noodles, bok choy, ginger",comfort healthy,/images/food/chinese-wok.jpg,4.33
+694,78,Rava Dosa,Breakfast,South Indian,80,Veg,"semolina, rice flour, cumin, green chilli, onions, coriander",comfort,/images/food/dosa.svg,4.71
+695,78,Ghee Roast Dosa,Breakfast,South Indian,90,Veg,"crispy dosa batter, clarified butter, gun powder spice, chutney",comfort,/images/food/dosa.svg,4.5
+696,78,Andhra Karam Dosa,Breakfast,South Indian,85,Vegan,"crispy rice dosa, fiery red chilli garlic karam chutney, onions",spicy comfort,/images/food/dosa.svg,4.14
+697,78,Chicken Ghee Roast,Starter,South Indian,240,Non-Veg,"succulent chicken, roasted red chillies, clarified butter, curry leaves",spicy comfort,/images/food/chicken-grill.svg,4.0
+698,78,Egg Dosa,Breakfast,South Indian,95,Non-Veg,"crispy dosa topped with spiced beaten egg, black pepper, onions",comfort,/images/food/dosa.svg,3.84
+699,78,Margherita Pizza,Pizza,Italian,190,Veg,"san marzano tomato sauce, fresh mozzarella, sweet basil, olive oil",comfort,/images/food/pizza.jpg,2.75
+700,78,Classic Chicken Lasagna,Main Course,Italian,290,Non-Veg,"layered pasta sheets, minced chicken ragu, bechamel, mozzarella",comfort,/images/food/pasta.svg,3.82
+701,78,Vegan Roasted Veggie Pizza,Pizza,Italian,230,Vegan,"thin crust, tomato basil sauce, zucchini, olives, bell peppers, cashew cheese",healthy comfort,/images/food/pizza.jpg,3.0
+702,78,Spiced Ginger Jaggery Cake,Dessert,Desserts & Sweets,95,Vegan,"whole wheat, fresh ginger spice, organic jaggery, cinnamon",sweet spicy,/images/food/chocolate-dessert.svg,3.14
+703,79,Shahi Tukda,Dessert,North Indian,80,Veg,"toasted brioche, saffron thickened milk, pistachios, cardamom",sweet comfort,/images/food/gulab-jamun.svg,3.33
+704,79,Paneer Butter Masala,Main Course,North Indian,170,Veg,"cottage cheese, tomato puree, butter, cream, kasuri methi",comfort,/images/food/curry-naan.jpg,3.67
+705,79,Kadai Mushroom,Main Course,North Indian,170,Vegan,"button mushrooms, capsicum, crushed coriander, tomato onion masala",spicy,/images/food/curry-naan.jpg,2.5
+706,79,Egg Curry & Jeera Rice,Combo,North Indian,155,Non-Veg,boiled eggs simmered in spiced onion gravy with cumin basmati rice,comfort spicy,/images/food/biryani.jpg,3.99
+707,79,Butter Chicken,Main Course,North Indian,230,Non-Veg,"tandoori chicken, velvety tomato makhani gravy, butter, fenugreek",comfort,/images/food/curry-naan.jpg,4.55
+708,79,Crispy Honey Chilli Potato,Starter,Chinese,135,Vegan,"fried potato fingers, sesame seeds, sweet chili garlic glaze",sweet spicy,/images/food/chinese-wok.jpg,3.0
+709,79,Chicken Clear Noodle Soup,Soup,Chinese,145,Non-Veg,"slow-simmered chicken broth, soft noodles, bok choy, ginger",comfort healthy,/images/food/chinese-wok.jpg,5.0
+710,79,Crispy Honey Chilli Potato,Starter,Chinese,120,Vegan,"fried potato fingers, sesame seeds, sweet chili garlic glaze",sweet spicy,/images/food/chinese-wok.jpg,3.33
+711,79,Avocado Sourdough Toast,Breakfast,Healthy & Salads,190,Vegan,"artisan sourdough, smashed avocado, chili flakes, microgreens",healthy spicy,/images/food/salad-bowl.svg,3.6
+712,80,Paneer Tikka Pizza,Pizza,Italian,180,Veg,"hand-tossed dough, mozzarella, spiced paneer, red onions, oregano",comfort spicy,/images/food/pizza.jpg,4.0
+713,80,Margherita Pizza,Pizza,Italian,165,Veg,"san marzano tomato sauce, fresh mozzarella, sweet basil, olive oil",comfort,/images/food/pizza.jpg,4.33
+714,80,Vegan Roasted Veggie Pizza,Pizza,Italian,170,Vegan,"thin crust, tomato basil sauce, zucchini, olives, bell peppers, cashew cheese",healthy comfort,/images/food/pizza.jpg,2.75
+715,80,Chicken Pepperoni Pizza,Pizza,Italian,205,Non-Veg,"crispy crust, mozzarella, smoked chicken pepperoni, chili flakes",spicy comfort,/images/food/pizza.jpg,2.0
+716,80,Peri Peri Chicken Pasta,Pasta,Italian,255,Non-Veg,"penne pasta, fiery peri peri grilled chicken, garlic tomato cream",spicy comfort,/images/food/pasta.svg,3.0
+717,80,Classic Veg Burger,Burger,Fast Food,100,Veg,"crispy vegetable patty, lettuce, tomato, cheddar, sesame bun",comfort,/images/food/burger-wrap.svg,3.8
+718,80,Grilled Chicken Club Sandwich,Sandwich,Fast Food,150,Non-Veg,"toasted bread, grilled chicken breast, egg, lettuce, mustard",comfort healthy,/images/food/burger-wrap.svg,4.32
+719,80,Vegan Falafel Pita,Wrap,Fast Food,135,Vegan,"chickpea falafel, hummus, pickled turnip, tahini, pita bread",healthy comfort,/images/food/burger-wrap.svg,2.5
+720,80,Warm Gulab Jamun,Dessert,Desserts & Sweets,65,Veg,"milk solids dumplings, cardamom rose sugar syrup, pistachios",sweet comfort,/images/food/gulab-jamun.svg,3.7
+721,2,Royal Family Biryani Handi (Serves 6),Party Pack,North Indian,1450,Non-Veg,"basmati rice, saffron chicken, boiled eggs, raita, salan",spicy comfort,/images/food/biryani.jpg,4.62
+722,16,Royal Family Biryani Handi (Serves 6),Party Pack,North Indian,1450,Non-Veg,"basmati rice, saffron chicken, boiled eggs, raita, salan",spicy comfort,/images/food/biryani.jpg,3.0
+723,42,Royal Family Biryani Handi (Serves 6),Party Pack,North Indian,1450,Non-Veg,"basmati rice, saffron chicken, boiled eggs, raita, salan",spicy comfort,/images/food/biryani.jpg,4.5
+724,54,Royal Family Biryani Handi (Serves 6),Party Pack,North Indian,1450,Non-Veg,"basmati rice, saffron chicken, boiled eggs, raita, salan",spicy comfort,/images/food/biryani.jpg,3.5
+725,3,Grand South Indian Banana Leaf Feast (Serves 10),Thali,South Indian,2800,Veg,"assorted dosas, idlis, pongal, sambar, payasam, sweets",comfort,/images/food/thali-meals.svg,3.8
+726,17,Grand South Indian Banana Leaf Feast (Serves 10),Thali,South Indian,2800,Veg,"assorted dosas, idlis, pongal, sambar, payasam, sweets",comfort,/images/food/thali-meals.svg,4.59
+727,43,Grand South Indian Banana Leaf Feast (Serves 10),Thali,South Indian,2800,Veg,"assorted dosas, idlis, pongal, sambar, payasam, sweets",comfort,/images/food/thali-meals.svg,4.0
+728,55,Grand South Indian Banana Leaf Feast (Serves 10),Thali,South Indian,2800,Veg,"assorted dosas, idlis, pongal, sambar, payasam, sweets",comfort,/images/food/thali-meals.svg,4.4
+729,4,Vegan Wellness Corporate Lunch Box (Serves 12),Party Pack,Healthy & Salads,3600,Vegan,"quinoa bowls, falafel wraps, sprout salads, chia puddings",healthy,/images/food/salad-bowl.svg,3.8
+730,18,Vegan Wellness Corporate Lunch Box (Serves 12),Party Pack,Healthy & Salads,3600,Vegan,"quinoa bowls, falafel wraps, sprout salads, chia puddings",healthy,/images/food/salad-bowl.svg,3.83
+731,44,Vegan Wellness Corporate Lunch Box (Serves 12),Party Pack,Healthy & Salads,3600,Vegan,"quinoa bowls, falafel wraps, sprout salads, chia puddings",healthy,/images/food/salad-bowl.svg,3.62
+732,56,Vegan Wellness Corporate Lunch Box (Serves 12),Party Pack,Healthy & Salads,3600,Vegan,"quinoa bowls, falafel wraps, sprout salads, chia puddings",healthy,/images/food/salad-bowl.svg,3.67
+733,5,Chef Signature Celebration Banquet (Serves 25),Catering,North Indian,9500,Non-Veg,"tandoori platters, butter chicken, biryani handis, naan, gulab jamun",comfort spicy,/images/food/thali-meals.svg,4.0
+734,19,Chef Signature Celebration Banquet (Serves 25),Catering,North Indian,9500,Non-Veg,"tandoori platters, butter chicken, biryani handis, naan, gulab jamun",comfort spicy,/images/food/thali-meals.svg,3.5
+735,45,Chef Signature Celebration Banquet (Serves 25),Catering,North Indian,9500,Non-Veg,"tandoori platters, butter chicken, biryani handis, naan, gulab jamun",comfort spicy,/images/food/thali-meals.svg,4.0
+736,57,Chef Signature Celebration Banquet (Serves 25),Catering,North Indian,9500,Non-Veg,"tandoori platters, butter chicken, biryani handis, naan, gulab jamun",comfort spicy,/images/food/thali-meals.svg,4.5
+737,6,Mega Veg Heritage Catering Feast (Serves 40),Catering,South Indian,14500,Veg,"live dosa counter, idli vada, Andhra meals, rasmalai, filter coffee",comfort sweet,/images/food/thali-meals.svg,4.0
+738,20,Mega Veg Heritage Catering Feast (Serves 40),Catering,South Indian,14500,Veg,"live dosa counter, idli vada, Andhra meals, rasmalai, filter coffee",comfort sweet,/images/food/thali-meals.svg,3.67
+739,46,Mega Veg Heritage Catering Feast (Serves 40),Catering,South Indian,14500,Veg,"live dosa counter, idli vada, Andhra meals, rasmalai, filter coffee",comfort sweet,/images/food/thali-meals.svg,4.0
+740,58,Mega Veg Heritage Catering Feast (Serves 40),Catering,South Indian,14500,Veg,"live dosa counter, idli vada, Andhra meals, rasmalai, filter coffee",comfort sweet,/images/food/thali-meals.svg,2.5
+741,7,Grand Gala Multi-Cuisine Party Pack (Serves 50),Catering,Italian,18500,Veg,"artisan pizzas, pasta trays, hakka noodles, brownies, gelato",comfort sweet,/images/food/thali-meals.svg,4.25
+742,21,Grand Gala Multi-Cuisine Party Pack (Serves 50),Catering,Italian,18500,Veg,"artisan pizzas, pasta trays, hakka noodles, brownies, gelato",comfort sweet,/images/food/thali-meals.svg,3.0
+743,47,Grand Gala Multi-Cuisine Party Pack (Serves 50),Catering,Italian,18500,Veg,"artisan pizzas, pasta trays, hakka noodles, brownies, gelato",comfort sweet,/images/food/thali-meals.svg,3.0
+744,59,Grand Gala Multi-Cuisine Party Pack (Serves 50),Catering,Italian,18500,Veg,"artisan pizzas, pasta trays, hakka noodles, brownies, gelato",comfort sweet,/images/food/thali-meals.svg,4.0

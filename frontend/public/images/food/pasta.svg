@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-label="Italian Pasta">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff0e0"/>
+      <stop offset="100%" stop-color="#fdd4ae"/>
+    </linearGradient>
+    <radialGradient id="plate" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="85%" stop-color="#f5efe6"/>
+      <stop offset="100%" stop-color="#e5dccf"/>
+    </radialGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#2c1810" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="400" height="240" fill="url(#bg)"/>
+  <circle cx="340" cy="40" r="70" fill="#ffffff" opacity="0.12"/>
+  <circle cx="60" cy="200" r="55" fill="#ffffff" opacity="0.10"/>
+  
+        <circle cx="200" cy="126" r="82" fill="url(#plate)" filter="url(#shadow)"/>
+        <circle cx="200" cy="126" r="64" fill="#f7efe4"/>
+        <path d="M148 128 Q175 82 225 96 Q258 126 226 158 Q175 170 148 128 Z" fill="#f2b84b"/>
+        <g fill="none" stroke="#ffd98a" stroke-width="7" stroke-linecap="round">
+          <path d="M162 114 Q198 92 234 114"/><path d="M158 130 Q200 112 240 132"/><path d="M168 144 Q202 132 230 146"/>
+        </g>
+        <circle cx="178" cy="112" r="8" fill="#d93829"/><circle cx="224" cy="134" r="8" fill="#d93829"/>
+        <ellipse cx="204" cy="116" rx="11" ry="5" fill="#2e8b57" transform="rotate(-18 204 116)"/>
+        
+</svg>
